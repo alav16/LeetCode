@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode129. SumRoottoLeafNumbers\LeetCode129. SumRoottoLeafNumbers\bin\Debug\LeetCode129.SumRoottoLeafNumbers.exe.config
+C:\Users\user\Desktop\LeetCode129. SumRoottoLeafNumbers\LeetCode129. SumRoottoLeafNumbers\bin\Debug\LeetCode129.SumRoottoLeafNumbers.exe
+C:\Users\user\Desktop\LeetCode129. SumRoottoLeafNumbers\LeetCode129. SumRoottoLeafNumbers\bin\Debug\LeetCode129.SumRoottoLeafNumbers.pdb
+C:\Users\user\Desktop\LeetCode129. SumRoottoLeafNumbers\LeetCode129. SumRoottoLeafNumbers\obj\Debug\LeetCode129. SumRoottoLeafNumbers.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode129. SumRoottoLeafNumbers\LeetCode129. SumRoottoLeafNumbers\obj\Debug\LeetCode129. SumRoottoLeafNumbers.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode129. SumRoottoLeafNumbers\LeetCode129. SumRoottoLeafNumbers\obj\Debug\LeetCode129.SumRoottoLeafNumbers.exe
+C:\Users\user\Desktop\LeetCode129. SumRoottoLeafNumbers\LeetCode129. SumRoottoLeafNumbers\obj\Debug\LeetCode129.SumRoottoLeafNumbers.pdb

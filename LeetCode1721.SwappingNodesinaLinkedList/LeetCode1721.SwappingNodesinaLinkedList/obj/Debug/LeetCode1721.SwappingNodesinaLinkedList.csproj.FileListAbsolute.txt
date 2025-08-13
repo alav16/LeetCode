@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode1721.SwappingNodesinaLinkedList\LeetCode1721.SwappingNodesinaLinkedList\bin\Debug\LeetCode1721.SwappingNodesinaLinkedList.exe.config
+C:\Users\user\Desktop\LeetCode1721.SwappingNodesinaLinkedList\LeetCode1721.SwappingNodesinaLinkedList\bin\Debug\LeetCode1721.SwappingNodesinaLinkedList.exe
+C:\Users\user\Desktop\LeetCode1721.SwappingNodesinaLinkedList\LeetCode1721.SwappingNodesinaLinkedList\bin\Debug\LeetCode1721.SwappingNodesinaLinkedList.pdb
+C:\Users\user\Desktop\LeetCode1721.SwappingNodesinaLinkedList\LeetCode1721.SwappingNodesinaLinkedList\obj\Debug\LeetCode1721.SwappingNodesinaLinkedList.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode1721.SwappingNodesinaLinkedList\LeetCode1721.SwappingNodesinaLinkedList\obj\Debug\LeetCode1721.SwappingNodesinaLinkedList.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode1721.SwappingNodesinaLinkedList\LeetCode1721.SwappingNodesinaLinkedList\obj\Debug\LeetCode1721.SwappingNodesinaLinkedList.exe
+C:\Users\user\Desktop\LeetCode1721.SwappingNodesinaLinkedList\LeetCode1721.SwappingNodesinaLinkedList\obj\Debug\LeetCode1721.SwappingNodesinaLinkedList.pdb

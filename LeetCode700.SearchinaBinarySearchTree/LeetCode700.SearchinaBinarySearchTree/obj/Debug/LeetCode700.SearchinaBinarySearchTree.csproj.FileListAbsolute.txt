@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode700.SearchinaBinarySearchTree\LeetCode700.SearchinaBinarySearchTree\obj\Debug\LeetCode700.SearchinaBinarySearchTree.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode700.SearchinaBinarySearchTree\LeetCode700.SearchinaBinarySearchTree\obj\Debug\LeetCode700.SearchinaBinarySearchTree.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode700.SearchinaBinarySearchTree\LeetCode700.SearchinaBinarySearchTree\bin\Debug\LeetCode700.SearchinaBinarySearchTree.exe.config
+C:\Users\user\Desktop\LeetCode700.SearchinaBinarySearchTree\LeetCode700.SearchinaBinarySearchTree\bin\Debug\LeetCode700.SearchinaBinarySearchTree.exe
+C:\Users\user\Desktop\LeetCode700.SearchinaBinarySearchTree\LeetCode700.SearchinaBinarySearchTree\bin\Debug\LeetCode700.SearchinaBinarySearchTree.pdb
+C:\Users\user\Desktop\LeetCode700.SearchinaBinarySearchTree\LeetCode700.SearchinaBinarySearchTree\obj\Debug\LeetCode700.SearchinaBinarySearchTree.exe
+C:\Users\user\Desktop\LeetCode700.SearchinaBinarySearchTree\LeetCode700.SearchinaBinarySearchTree\obj\Debug\LeetCode700.SearchinaBinarySearchTree.pdb

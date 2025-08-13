@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode112.PathSum\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5E8DEAD2-5B1A-49EC-9E13-6894C5FAA72F}|LeetCode112.PathSum\\LeetCode112.PathSum.csproj|c:\\users\\user\\desktop\\leetcode112.pathsum\\leetcode112.pathsum\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E8DEAD2-5B1A-49EC-9E13-6894C5FAA72F}|LeetCode112.PathSum\\LeetCode112.PathSum.csproj|solutionrelative:leetcode112.pathsum\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode112.PathSum\\LeetCode112.PathSum\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode112.PathSum\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode112.PathSum\\LeetCode112.PathSum\\Program.cs*",
+              "RelativeToolTip": "LeetCode112.PathSum\\Program.cs*",
+              "ViewState": "AgIAABgAAAAAAAAAAAAQwD0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T06:51:25.889Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

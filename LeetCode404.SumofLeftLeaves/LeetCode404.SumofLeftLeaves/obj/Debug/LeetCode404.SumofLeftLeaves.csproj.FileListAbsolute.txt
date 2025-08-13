@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode404.SumofLeftLeaves\LeetCode404.SumofLeftLeaves\bin\Debug\LeetCode404.SumofLeftLeaves.exe.config
+C:\Users\user\Desktop\LeetCode404.SumofLeftLeaves\LeetCode404.SumofLeftLeaves\bin\Debug\LeetCode404.SumofLeftLeaves.exe
+C:\Users\user\Desktop\LeetCode404.SumofLeftLeaves\LeetCode404.SumofLeftLeaves\bin\Debug\LeetCode404.SumofLeftLeaves.pdb
+C:\Users\user\Desktop\LeetCode404.SumofLeftLeaves\LeetCode404.SumofLeftLeaves\obj\Debug\LeetCode404.SumofLeftLeaves.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode404.SumofLeftLeaves\LeetCode404.SumofLeftLeaves\obj\Debug\LeetCode404.SumofLeftLeaves.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode404.SumofLeftLeaves\LeetCode404.SumofLeftLeaves\obj\Debug\LeetCode404.SumofLeftLeaves.exe
+C:\Users\user\Desktop\LeetCode404.SumofLeftLeaves\LeetCode404.SumofLeftLeaves\obj\Debug\LeetCode404.SumofLeftLeaves.pdb

@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode227.BasicCalculatorII\LeetCode227.BasicCalculatorII\bin\Debug\LeetCode227.BasicCalculatorII.exe.config
+C:\Users\user\Desktop\LeetCode227.BasicCalculatorII\LeetCode227.BasicCalculatorII\bin\Debug\LeetCode227.BasicCalculatorII.exe
+C:\Users\user\Desktop\LeetCode227.BasicCalculatorII\LeetCode227.BasicCalculatorII\bin\Debug\LeetCode227.BasicCalculatorII.pdb
+C:\Users\user\Desktop\LeetCode227.BasicCalculatorII\LeetCode227.BasicCalculatorII\obj\Debug\LeetCode227.BasicCalculatorII.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode227.BasicCalculatorII\LeetCode227.BasicCalculatorII\obj\Debug\LeetCode227.BasicCalculatorII.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode227.BasicCalculatorII\LeetCode227.BasicCalculatorII\obj\Debug\LeetCode227.BasicCalculatorII.exe
+C:\Users\user\Desktop\LeetCode227.BasicCalculatorII\LeetCode227.BasicCalculatorII\obj\Debug\LeetCode227.BasicCalculatorII.pdb

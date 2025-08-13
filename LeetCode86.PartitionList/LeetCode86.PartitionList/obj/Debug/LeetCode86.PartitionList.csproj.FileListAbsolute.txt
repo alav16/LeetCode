@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode86.PartitionList\LeetCode86.PartitionList\bin\Debug\LeetCode86.PartitionList.exe.config
+C:\Users\user\Desktop\LeetCode86.PartitionList\LeetCode86.PartitionList\bin\Debug\LeetCode86.PartitionList.exe
+C:\Users\user\Desktop\LeetCode86.PartitionList\LeetCode86.PartitionList\bin\Debug\LeetCode86.PartitionList.pdb
+C:\Users\user\Desktop\LeetCode86.PartitionList\LeetCode86.PartitionList\obj\Debug\LeetCode86.PartitionList.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode86.PartitionList\LeetCode86.PartitionList\obj\Debug\LeetCode86.PartitionList.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode86.PartitionList\LeetCode86.PartitionList\obj\Debug\LeetCode86.PartitionList.exe
+C:\Users\user\Desktop\LeetCode86.PartitionList\LeetCode86.PartitionList\obj\Debug\LeetCode86.PartitionList.pdb

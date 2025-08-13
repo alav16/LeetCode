@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode203.RemoveLinkedListElements\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5A0403-D2F3-432D-A84B-81AAAB02E9CB}|LeetCode203.RemoveLinkedListElements\\LeetCode203.RemoveLinkedListElements.csproj|c:\\users\\user\\desktop\\leetcode203.removelinkedlistelements\\leetcode203.removelinkedlistelements\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5A0403-D2F3-432D-A84B-81AAAB02E9CB}|LeetCode203.RemoveLinkedListElements\\LeetCode203.RemoveLinkedListElements.csproj|solutionrelative:leetcode203.removelinkedlistelements\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode203.RemoveLinkedListElements\\LeetCode203.RemoveLinkedListElements\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode203.RemoveLinkedListElements\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode203.RemoveLinkedListElements\\LeetCode203.RemoveLinkedListElements\\Program.cs",
+              "RelativeToolTip": "LeetCode203.RemoveLinkedListElements\\Program.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAowFEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T18:51:35.782Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

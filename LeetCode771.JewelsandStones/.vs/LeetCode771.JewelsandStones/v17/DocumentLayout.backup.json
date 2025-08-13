@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode\\LeetCode771.JewelsandStones\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7850442-ECE0-4129-9663-63B7EFB9EA93}|LeetCode771.JewelsandStones\\LeetCode771.JewelsandStones.csproj|c:\\users\\user\\desktop\\leetcode\\leetcode771.jewelsandstones\\leetcode771.jewelsandstones\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7850442-ECE0-4129-9663-63B7EFB9EA93}|LeetCode771.JewelsandStones\\LeetCode771.JewelsandStones.csproj|solutionrelative:leetcode771.jewelsandstones\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode\\LeetCode771.JewelsandStones\\LeetCode771.JewelsandStones\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode771.JewelsandStones\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode\\LeetCode771.JewelsandStones\\LeetCode771.JewelsandStones\\Program.cs",
+              "RelativeToolTip": "LeetCode771.JewelsandStones\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T10:27:09.984Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

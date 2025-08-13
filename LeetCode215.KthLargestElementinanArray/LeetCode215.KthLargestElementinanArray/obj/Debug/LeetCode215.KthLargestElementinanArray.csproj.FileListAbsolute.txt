@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode215.KthLargestElementinanArray\LeetCode215.KthLargestElementinanArray\bin\Debug\LeetCode215.KthLargestElementinanArray.exe.config
+C:\Users\user\Desktop\LeetCode215.KthLargestElementinanArray\LeetCode215.KthLargestElementinanArray\bin\Debug\LeetCode215.KthLargestElementinanArray.exe
+C:\Users\user\Desktop\LeetCode215.KthLargestElementinanArray\LeetCode215.KthLargestElementinanArray\bin\Debug\LeetCode215.KthLargestElementinanArray.pdb
+C:\Users\user\Desktop\LeetCode215.KthLargestElementinanArray\LeetCode215.KthLargestElementinanArray\obj\Debug\LeetCode215.KthLargestElementinanArray.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode215.KthLargestElementinanArray\LeetCode215.KthLargestElementinanArray\obj\Debug\LeetCode215.KthLargestElementinanArray.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode215.KthLargestElementinanArray\LeetCode215.KthLargestElementinanArray\obj\Debug\LeetCode215.KthLargestElementinanArray.exe
+C:\Users\user\Desktop\LeetCode215.KthLargestElementinanArray\LeetCode215.KthLargestElementinanArray\obj\Debug\LeetCode215.KthLargestElementinanArray.pdb

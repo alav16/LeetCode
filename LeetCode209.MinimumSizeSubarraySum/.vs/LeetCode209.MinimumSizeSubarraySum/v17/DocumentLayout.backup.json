@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode209.MinimumSizeSubarraySum\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F34F63D-1C04-48BD-AB17-253217FF356F}|LeetCode209.MinimumSizeSubarraySum\\LeetCode209.MinimumSizeSubarraySum.csproj|c:\\users\\user\\desktop\\leetcode209.minimumsizesubarraysum\\leetcode209.minimumsizesubarraysum\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F34F63D-1C04-48BD-AB17-253217FF356F}|LeetCode209.MinimumSizeSubarraySum\\LeetCode209.MinimumSizeSubarraySum.csproj|solutionrelative:leetcode209.minimumsizesubarraysum\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode209.MinimumSizeSubarraySum\\LeetCode209.MinimumSizeSubarraySum\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode209.MinimumSizeSubarraySum\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode209.MinimumSizeSubarraySum\\LeetCode209.MinimumSizeSubarraySum\\Program.cs*",
+              "RelativeToolTip": "LeetCode209.MinimumSizeSubarraySum\\Program.cs*",
+              "ViewState": "AgIAABQAAAAAAAAAAAAUwCIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T03:38:38.82Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

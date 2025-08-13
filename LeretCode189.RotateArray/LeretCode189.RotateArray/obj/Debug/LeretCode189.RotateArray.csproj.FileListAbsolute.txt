@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeretCode189.RotateArray\LeretCode189.RotateArray\bin\Debug\LeretCode189.RotateArray.exe.config
+C:\Users\user\Desktop\LeretCode189.RotateArray\LeretCode189.RotateArray\bin\Debug\LeretCode189.RotateArray.exe
+C:\Users\user\Desktop\LeretCode189.RotateArray\LeretCode189.RotateArray\bin\Debug\LeretCode189.RotateArray.pdb
+C:\Users\user\Desktop\LeretCode189.RotateArray\LeretCode189.RotateArray\obj\Debug\LeretCode189.RotateArray.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeretCode189.RotateArray\LeretCode189.RotateArray\obj\Debug\LeretCode189.RotateArray.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeretCode189.RotateArray\LeretCode189.RotateArray\obj\Debug\LeretCode189.RotateArray.exe
+C:\Users\user\Desktop\LeretCode189.RotateArray\LeretCode189.RotateArray\obj\Debug\LeretCode189.RotateArray.pdb

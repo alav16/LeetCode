@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode98.ValidateBinarySearchTree\LeetCode98.ValidateBinarySearchTree\bin\Debug\LeetCode98.ValidateBinarySearchTree.exe.config
+C:\Users\user\Desktop\LeetCode98.ValidateBinarySearchTree\LeetCode98.ValidateBinarySearchTree\bin\Debug\LeetCode98.ValidateBinarySearchTree.exe
+C:\Users\user\Desktop\LeetCode98.ValidateBinarySearchTree\LeetCode98.ValidateBinarySearchTree\bin\Debug\LeetCode98.ValidateBinarySearchTree.pdb
+C:\Users\user\Desktop\LeetCode98.ValidateBinarySearchTree\LeetCode98.ValidateBinarySearchTree\obj\Debug\LeetCode98.ValidateBinarySearchTree.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode98.ValidateBinarySearchTree\LeetCode98.ValidateBinarySearchTree\obj\Debug\LeetCode98.ValidateBinarySearchTree.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode98.ValidateBinarySearchTree\LeetCode98.ValidateBinarySearchTree\obj\Debug\LeetCode98.ValidateBinarySearchTree.exe
+C:\Users\user\Desktop\LeetCode98.ValidateBinarySearchTree\LeetCode98.ValidateBinarySearchTree\obj\Debug\LeetCode98.ValidateBinarySearchTree.pdb

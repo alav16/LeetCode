@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode145.BinaryTreePostorderTraversal\LeetCode145.BinaryTreePostorderTraversal\bin\Debug\LeetCode145.BinaryTreePostorderTraversal.exe.config
+C:\Users\user\Desktop\LeetCode145.BinaryTreePostorderTraversal\LeetCode145.BinaryTreePostorderTraversal\bin\Debug\LeetCode145.BinaryTreePostorderTraversal.exe
+C:\Users\user\Desktop\LeetCode145.BinaryTreePostorderTraversal\LeetCode145.BinaryTreePostorderTraversal\bin\Debug\LeetCode145.BinaryTreePostorderTraversal.pdb
+C:\Users\user\Desktop\LeetCode145.BinaryTreePostorderTraversal\LeetCode145.BinaryTreePostorderTraversal\obj\Debug\LeetCode145.BinaryTreePostorderTraversal.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode145.BinaryTreePostorderTraversal\LeetCode145.BinaryTreePostorderTraversal\obj\Debug\LeetCode145.BinaryTreePostorderTraversal.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode145.BinaryTreePostorderTraversal\LeetCode145.BinaryTreePostorderTraversal\obj\Debug\LeetCode145.BinaryTreePostorderTraversal.exe
+C:\Users\user\Desktop\LeetCode145.BinaryTreePostorderTraversal\LeetCode145.BinaryTreePostorderTraversal\obj\Debug\LeetCode145.BinaryTreePostorderTraversal.pdb

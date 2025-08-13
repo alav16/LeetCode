@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode389.FindtheDifference\LeetCode389.FindtheDifference\bin\Debug\LeetCode389.FindtheDifference.exe.config
+C:\Users\user\Desktop\LeetCode389.FindtheDifference\LeetCode389.FindtheDifference\bin\Debug\LeetCode389.FindtheDifference.exe
+C:\Users\user\Desktop\LeetCode389.FindtheDifference\LeetCode389.FindtheDifference\bin\Debug\LeetCode389.FindtheDifference.pdb
+C:\Users\user\Desktop\LeetCode389.FindtheDifference\LeetCode389.FindtheDifference\obj\Debug\LeetCode389.FindtheDifference.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode389.FindtheDifference\LeetCode389.FindtheDifference\obj\Debug\LeetCode389.FindtheDifference.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode389.FindtheDifference\LeetCode389.FindtheDifference\obj\Debug\LeetCode389.FindtheDifference.exe
+C:\Users\user\Desktop\LeetCode389.FindtheDifference\LeetCode389.FindtheDifference\obj\Debug\LeetCode389.FindtheDifference.pdb

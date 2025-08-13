@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode13.RomantoInteger\LeetCode13.RomantoInteger\bin\Debug\LeetCode13.RomantoInteger.exe.config
+C:\Users\user\Desktop\LeetCode13.RomantoInteger\LeetCode13.RomantoInteger\bin\Debug\LeetCode13.RomantoInteger.exe
+C:\Users\user\Desktop\LeetCode13.RomantoInteger\LeetCode13.RomantoInteger\bin\Debug\LeetCode13.RomantoInteger.pdb
+C:\Users\user\Desktop\LeetCode13.RomantoInteger\LeetCode13.RomantoInteger\obj\Debug\LeetCode13.RomantoInteger.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode13.RomantoInteger\LeetCode13.RomantoInteger\obj\Debug\LeetCode13.RomantoInteger.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode13.RomantoInteger\LeetCode13.RomantoInteger\obj\Debug\LeetCode13.RomantoInteger.exe
+C:\Users\user\Desktop\LeetCode13.RomantoInteger\LeetCode13.RomantoInteger\obj\Debug\LeetCode13.RomantoInteger.pdb

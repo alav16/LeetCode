@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode136SingleNumber\LeetCode136SingleNumber\bin\Debug\LeetCode136SingleNumber.exe.config
+C:\Users\user\Desktop\LeetCode136SingleNumber\LeetCode136SingleNumber\bin\Debug\LeetCode136SingleNumber.exe
+C:\Users\user\Desktop\LeetCode136SingleNumber\LeetCode136SingleNumber\bin\Debug\LeetCode136SingleNumber.pdb
+C:\Users\user\Desktop\LeetCode136SingleNumber\LeetCode136SingleNumber\obj\Debug\LeetCode136SingleNumber.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode136SingleNumber\LeetCode136SingleNumber\obj\Debug\LeetCode136SingleNumber.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode136SingleNumber\LeetCode136SingleNumber\obj\Debug\LeetCode136SingleNumber.exe
+C:\Users\user\Desktop\LeetCode136SingleNumber\LeetCode136SingleNumber\obj\Debug\LeetCode136SingleNumber.pdb

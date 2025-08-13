@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode394.DecodeString\LeetCode394.DecodeString\bin\Debug\LeetCode394.DecodeString.exe.config
+C:\Users\user\Desktop\LeetCode394.DecodeString\LeetCode394.DecodeString\bin\Debug\LeetCode394.DecodeString.exe
+C:\Users\user\Desktop\LeetCode394.DecodeString\LeetCode394.DecodeString\bin\Debug\LeetCode394.DecodeString.pdb
+C:\Users\user\Desktop\LeetCode394.DecodeString\LeetCode394.DecodeString\obj\Debug\LeetCode394.DecodeString.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode394.DecodeString\LeetCode394.DecodeString\obj\Debug\LeetCode394.DecodeString.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode394.DecodeString\LeetCode394.DecodeString\obj\Debug\LeetCode394.DecodeString.exe
+C:\Users\user\Desktop\LeetCode394.DecodeString\LeetCode394.DecodeString\obj\Debug\LeetCode394.DecodeString.pdb

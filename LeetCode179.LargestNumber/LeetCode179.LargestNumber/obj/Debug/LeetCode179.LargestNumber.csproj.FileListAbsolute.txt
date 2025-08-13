@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode179.LargestNumber\LeetCode179.LargestNumber\bin\Debug\LeetCode179.LargestNumber.exe.config
+C:\Users\user\Desktop\LeetCode179.LargestNumber\LeetCode179.LargestNumber\bin\Debug\LeetCode179.LargestNumber.exe
+C:\Users\user\Desktop\LeetCode179.LargestNumber\LeetCode179.LargestNumber\bin\Debug\LeetCode179.LargestNumber.pdb
+C:\Users\user\Desktop\LeetCode179.LargestNumber\LeetCode179.LargestNumber\obj\Debug\LeetCode179.LargestNumber.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode179.LargestNumber\LeetCode179.LargestNumber\obj\Debug\LeetCode179.LargestNumber.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode179.LargestNumber\LeetCode179.LargestNumber\obj\Debug\LeetCode179.LargestNumber.exe
+C:\Users\user\Desktop\LeetCode179.LargestNumber\LeetCode179.LargestNumber\obj\Debug\LeetCode179.LargestNumber.pdb

@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode113.PathSumII\LeetCode113.PathSumII\bin\Debug\LeetCode113.PathSumII.exe.config
+C:\Users\user\Desktop\LeetCode113.PathSumII\LeetCode113.PathSumII\bin\Debug\LeetCode113.PathSumII.exe
+C:\Users\user\Desktop\LeetCode113.PathSumII\LeetCode113.PathSumII\bin\Debug\LeetCode113.PathSumII.pdb
+C:\Users\user\Desktop\LeetCode113.PathSumII\LeetCode113.PathSumII\obj\Debug\LeetCode113.PathSumII.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode113.PathSumII\LeetCode113.PathSumII\obj\Debug\LeetCode113.PathSumII.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode113.PathSumII\LeetCode113.PathSumII\obj\Debug\LeetCode113.PathSumII.exe
+C:\Users\user\Desktop\LeetCode113.PathSumII\LeetCode113.PathSumII\obj\Debug\LeetCode113.PathSumII.pdb

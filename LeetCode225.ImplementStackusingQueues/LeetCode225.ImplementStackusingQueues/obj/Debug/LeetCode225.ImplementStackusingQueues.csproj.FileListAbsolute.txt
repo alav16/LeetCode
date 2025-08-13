@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode225.ImplementStackusingQueues\LeetCode225.ImplementStackusingQueues\bin\Debug\LeetCode225.ImplementStackusingQueues.exe.config
+C:\Users\user\Desktop\LeetCode225.ImplementStackusingQueues\LeetCode225.ImplementStackusingQueues\bin\Debug\LeetCode225.ImplementStackusingQueues.exe
+C:\Users\user\Desktop\LeetCode225.ImplementStackusingQueues\LeetCode225.ImplementStackusingQueues\bin\Debug\LeetCode225.ImplementStackusingQueues.pdb
+C:\Users\user\Desktop\LeetCode225.ImplementStackusingQueues\LeetCode225.ImplementStackusingQueues\obj\Debug\LeetCode225.ImplementStackusingQueues.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode225.ImplementStackusingQueues\LeetCode225.ImplementStackusingQueues\obj\Debug\LeetCode225.ImplementStackusingQueues.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode225.ImplementStackusingQueues\LeetCode225.ImplementStackusingQueues\obj\Debug\LeetCode225.ImplementStackusingQueues.exe
+C:\Users\user\Desktop\LeetCode225.ImplementStackusingQueues\LeetCode225.ImplementStackusingQueues\obj\Debug\LeetCode225.ImplementStackusingQueues.pdb

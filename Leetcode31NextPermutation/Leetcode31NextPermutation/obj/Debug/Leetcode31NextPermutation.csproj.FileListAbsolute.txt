@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\Leetcode31NextPermutation\Leetcode31NextPermutation\obj\Debug\Leetcode31NextPermutation.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\Leetcode31NextPermutation\Leetcode31NextPermutation\obj\Debug\Leetcode31NextPermutation.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Leetcode31NextPermutation\Leetcode31NextPermutation\bin\Debug\Leetcode31NextPermutation.exe.config
+C:\Users\user\Desktop\Leetcode31NextPermutation\Leetcode31NextPermutation\bin\Debug\Leetcode31NextPermutation.exe
+C:\Users\user\Desktop\Leetcode31NextPermutation\Leetcode31NextPermutation\bin\Debug\Leetcode31NextPermutation.pdb
+C:\Users\user\Desktop\Leetcode31NextPermutation\Leetcode31NextPermutation\obj\Debug\Leetcode31NextPermutation.exe
+C:\Users\user\Desktop\Leetcode31NextPermutation\Leetcode31NextPermutation\obj\Debug\Leetcode31NextPermutation.pdb

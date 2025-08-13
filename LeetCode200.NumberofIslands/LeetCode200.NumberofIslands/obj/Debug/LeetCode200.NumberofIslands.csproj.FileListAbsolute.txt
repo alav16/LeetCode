@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode200.NumberofIslands\LeetCode200.NumberofIslands\bin\Debug\LeetCode200.NumberofIslands.exe.config
+C:\Users\user\Desktop\LeetCode200.NumberofIslands\LeetCode200.NumberofIslands\bin\Debug\LeetCode200.NumberofIslands.exe
+C:\Users\user\Desktop\LeetCode200.NumberofIslands\LeetCode200.NumberofIslands\bin\Debug\LeetCode200.NumberofIslands.pdb
+C:\Users\user\Desktop\LeetCode200.NumberofIslands\LeetCode200.NumberofIslands\obj\Debug\LeetCode200.NumberofIslands.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode200.NumberofIslands\LeetCode200.NumberofIslands\obj\Debug\LeetCode200.NumberofIslands.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode200.NumberofIslands\LeetCode200.NumberofIslands\obj\Debug\LeetCode200.NumberofIslands.exe
+C:\Users\user\Desktop\LeetCode200.NumberofIslands\LeetCode200.NumberofIslands\obj\Debug\LeetCode200.NumberofIslands.pdb

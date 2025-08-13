@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode448.FindAllNumbersDisappearedinanArray\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{68598FC7-3793-4998-A783-8AAF9E173798}|LeetCode448.FindAllNumbersDisappearedinanArray\\LeetCode448.FindAllNumbersDisappearedinanArray.csproj|c:\\users\\user\\desktop\\leetcode448.findallnumbersdisappearedinanarray\\leetcode448.findallnumbersdisappearedinanarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68598FC7-3793-4998-A783-8AAF9E173798}|LeetCode448.FindAllNumbersDisappearedinanArray\\LeetCode448.FindAllNumbersDisappearedinanArray.csproj|solutionrelative:leetcode448.findallnumbersdisappearedinanarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode448.FindAllNumbersDisappearedinanArray\\LeetCode448.FindAllNumbersDisappearedinanArray\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode448.FindAllNumbersDisappearedinanArray\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode448.FindAllNumbersDisappearedinanArray\\LeetCode448.FindAllNumbersDisappearedinanArray\\Program.cs",
+              "RelativeToolTip": "LeetCode448.FindAllNumbersDisappearedinanArray\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T18:28:21.389Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

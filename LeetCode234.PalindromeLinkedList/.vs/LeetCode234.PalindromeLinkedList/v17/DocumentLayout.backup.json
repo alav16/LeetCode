@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode234.PalindromeLinkedList\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B89348EA-256E-44AF-A66F-AFAD5D4AE6DD}|LeetCode234.PalindromeLinkedList\\LeetCode234.PalindromeLinkedList.csproj|c:\\users\\user\\desktop\\leetcode234.palindromelinkedlist\\leetcode234.palindromelinkedlist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B89348EA-256E-44AF-A66F-AFAD5D4AE6DD}|LeetCode234.PalindromeLinkedList\\LeetCode234.PalindromeLinkedList.csproj|solutionrelative:leetcode234.palindromelinkedlist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode234.PalindromeLinkedList\\LeetCode234.PalindromeLinkedList\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode234.PalindromeLinkedList\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode234.PalindromeLinkedList\\LeetCode234.PalindromeLinkedList\\Program.cs*",
+              "RelativeToolTip": "LeetCode234.PalindromeLinkedList\\Program.cs*",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T06:21:04.2Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

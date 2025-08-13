@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode965.UnivaluedBinaryTree\LeetCode965.UnivaluedBinaryTree\bin\Debug\LeetCode965.UnivaluedBinaryTree.exe.config
+C:\Users\user\Desktop\LeetCode965.UnivaluedBinaryTree\LeetCode965.UnivaluedBinaryTree\bin\Debug\LeetCode965.UnivaluedBinaryTree.exe
+C:\Users\user\Desktop\LeetCode965.UnivaluedBinaryTree\LeetCode965.UnivaluedBinaryTree\bin\Debug\LeetCode965.UnivaluedBinaryTree.pdb
+C:\Users\user\Desktop\LeetCode965.UnivaluedBinaryTree\LeetCode965.UnivaluedBinaryTree\obj\Debug\LeetCode965.UnivaluedBinaryTree.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode965.UnivaluedBinaryTree\LeetCode965.UnivaluedBinaryTree\obj\Debug\LeetCode965.UnivaluedBinaryTree.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode965.UnivaluedBinaryTree\LeetCode965.UnivaluedBinaryTree\obj\Debug\LeetCode965.UnivaluedBinaryTree.exe
+C:\Users\user\Desktop\LeetCode965.UnivaluedBinaryTree\LeetCode965.UnivaluedBinaryTree\obj\Debug\LeetCode965.UnivaluedBinaryTree.pdb

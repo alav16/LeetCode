@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode705.DesignHashSet\LeetCode705.DesignHashSet\bin\Debug\LeetCode705.DesignHashSet.exe.config
+C:\Users\user\Desktop\LeetCode705.DesignHashSet\LeetCode705.DesignHashSet\bin\Debug\LeetCode705.DesignHashSet.exe
+C:\Users\user\Desktop\LeetCode705.DesignHashSet\LeetCode705.DesignHashSet\bin\Debug\LeetCode705.DesignHashSet.pdb
+C:\Users\user\Desktop\LeetCode705.DesignHashSet\LeetCode705.DesignHashSet\obj\Debug\LeetCode705.DesignHashSet.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode705.DesignHashSet\LeetCode705.DesignHashSet\obj\Debug\LeetCode705.DesignHashSet.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode705.DesignHashSet\LeetCode705.DesignHashSet\obj\Debug\LeetCode705.DesignHashSet.exe
+C:\Users\user\Desktop\LeetCode705.DesignHashSet\LeetCode705.DesignHashSet\obj\Debug\LeetCode705.DesignHashSet.pdb

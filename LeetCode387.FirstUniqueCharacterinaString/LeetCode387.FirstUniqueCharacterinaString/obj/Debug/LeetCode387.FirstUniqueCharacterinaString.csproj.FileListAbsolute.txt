@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode387.FirstUniqueCharacterinaString\LeetCode387.FirstUniqueCharacterinaString\bin\Debug\LeetCode387.FirstUniqueCharacterinaString.exe.config
+C:\Users\user\Desktop\LeetCode387.FirstUniqueCharacterinaString\LeetCode387.FirstUniqueCharacterinaString\bin\Debug\LeetCode387.FirstUniqueCharacterinaString.exe
+C:\Users\user\Desktop\LeetCode387.FirstUniqueCharacterinaString\LeetCode387.FirstUniqueCharacterinaString\bin\Debug\LeetCode387.FirstUniqueCharacterinaString.pdb
+C:\Users\user\Desktop\LeetCode387.FirstUniqueCharacterinaString\LeetCode387.FirstUniqueCharacterinaString\obj\Debug\LeetCode387.FirstUniqueCharacterinaString.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode387.FirstUniqueCharacterinaString\LeetCode387.FirstUniqueCharacterinaString\obj\Debug\LeetCode387.FirstUniqueCharacterinaString.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode387.FirstUniqueCharacterinaString\LeetCode387.FirstUniqueCharacterinaString\obj\Debug\LeetCode387.FirstUniqueCharacterinaString.exe
+C:\Users\user\Desktop\LeetCode387.FirstUniqueCharacterinaString\LeetCode387.FirstUniqueCharacterinaString\obj\Debug\LeetCode387.FirstUniqueCharacterinaString.pdb

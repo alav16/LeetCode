@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode155.MinStack\LeetCode155.MinStack\bin\Debug\LeetCode155.MinStack.exe.config
+C:\Users\user\Desktop\LeetCode155.MinStack\LeetCode155.MinStack\bin\Debug\LeetCode155.MinStack.exe
+C:\Users\user\Desktop\LeetCode155.MinStack\LeetCode155.MinStack\bin\Debug\LeetCode155.MinStack.pdb
+C:\Users\user\Desktop\LeetCode155.MinStack\LeetCode155.MinStack\obj\Debug\LeetCode155.MinStack.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode155.MinStack\LeetCode155.MinStack\obj\Debug\LeetCode155.MinStack.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode155.MinStack\LeetCode155.MinStack\obj\Debug\LeetCode155.MinStack.exe
+C:\Users\user\Desktop\LeetCode155.MinStack\LeetCode155.MinStack\obj\Debug\LeetCode155.MinStack.pdb

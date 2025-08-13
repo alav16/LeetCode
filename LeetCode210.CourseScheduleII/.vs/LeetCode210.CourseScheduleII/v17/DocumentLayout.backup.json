@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode210.CourseScheduleII\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E6472A01-D0C7-44EA-87F1-3B4FF9896404}|LeetCode210.CourseScheduleII\\LeetCode210.CourseScheduleII.csproj|c:\\users\\user\\desktop\\leetcode210.coursescheduleii\\leetcode210.coursescheduleii\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6472A01-D0C7-44EA-87F1-3B4FF9896404}|LeetCode210.CourseScheduleII\\LeetCode210.CourseScheduleII.csproj|solutionrelative:leetcode210.coursescheduleii\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode210.CourseScheduleII\\LeetCode210.CourseScheduleII\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode210.CourseScheduleII\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode210.CourseScheduleII\\LeetCode210.CourseScheduleII\\Program.cs*",
+              "RelativeToolTip": "LeetCode210.CourseScheduleII\\Program.cs*",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwEAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T13:05:59.218Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

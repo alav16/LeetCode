@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LeetCode1456.MaximumNumberofVowelsinaSubstringofGiven", "LeetCode1456.MaximumNumberofVowelsinaSubstringofGiven\LeetCode1456.MaximumNumberofVowelsinaSubstringofGiven.csproj", "{68D2D4CD-50CD-461C-8722-12106F2ECC4D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{68D2D4CD-50CD-461C-8722-12106F2ECC4D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68D2D4CD-50CD-461C-8722-12106F2ECC4D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68D2D4CD-50CD-461C-8722-12106F2ECC4D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68D2D4CD-50CD-461C-8722-12106F2ECC4D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

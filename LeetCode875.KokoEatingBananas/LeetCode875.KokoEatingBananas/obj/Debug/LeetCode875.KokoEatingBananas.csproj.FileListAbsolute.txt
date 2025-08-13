@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode875.KokoEatingBananas\LeetCode875.KokoEatingBananas\bin\Debug\LeetCode875.KokoEatingBananas.exe.config
+C:\Users\user\Desktop\LeetCode875.KokoEatingBananas\LeetCode875.KokoEatingBananas\bin\Debug\LeetCode875.KokoEatingBananas.exe
+C:\Users\user\Desktop\LeetCode875.KokoEatingBananas\LeetCode875.KokoEatingBananas\bin\Debug\LeetCode875.KokoEatingBananas.pdb
+C:\Users\user\Desktop\LeetCode875.KokoEatingBananas\LeetCode875.KokoEatingBananas\obj\Debug\LeetCode875.KokoEatingBananas.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode875.KokoEatingBananas\LeetCode875.KokoEatingBananas\obj\Debug\LeetCode875.KokoEatingBananas.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode875.KokoEatingBananas\LeetCode875.KokoEatingBananas\obj\Debug\LeetCode875.KokoEatingBananas.exe
+C:\Users\user\Desktop\LeetCode875.KokoEatingBananas\LeetCode875.KokoEatingBananas\obj\Debug\LeetCode875.KokoEatingBananas.pdb

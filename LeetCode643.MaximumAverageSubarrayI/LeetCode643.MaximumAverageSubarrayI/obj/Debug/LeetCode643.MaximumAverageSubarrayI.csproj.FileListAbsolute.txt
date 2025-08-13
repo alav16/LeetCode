@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode643.MaximumAverageSubarrayI\LeetCode643.MaximumAverageSubarrayI\bin\Debug\LeetCode643.MaximumAverageSubarrayI.exe.config
+C:\Users\user\Desktop\LeetCode643.MaximumAverageSubarrayI\LeetCode643.MaximumAverageSubarrayI\bin\Debug\LeetCode643.MaximumAverageSubarrayI.exe
+C:\Users\user\Desktop\LeetCode643.MaximumAverageSubarrayI\LeetCode643.MaximumAverageSubarrayI\bin\Debug\LeetCode643.MaximumAverageSubarrayI.pdb
+C:\Users\user\Desktop\LeetCode643.MaximumAverageSubarrayI\LeetCode643.MaximumAverageSubarrayI\obj\Debug\LeetCode643.MaximumAverageSubarrayI.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode643.MaximumAverageSubarrayI\LeetCode643.MaximumAverageSubarrayI\obj\Debug\LeetCode643.MaximumAverageSubarrayI.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode643.MaximumAverageSubarrayI\LeetCode643.MaximumAverageSubarrayI\obj\Debug\LeetCode643.MaximumAverageSubarrayI.exe
+C:\Users\user\Desktop\LeetCode643.MaximumAverageSubarrayI\LeetCode643.MaximumAverageSubarrayI\obj\Debug\LeetCode643.MaximumAverageSubarrayI.pdb

@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode724FindPivotIndex\LeetCode724FindPivotIndex\bin\Debug\LeetCode724FindPivotIndex.exe.config
+C:\Users\user\Desktop\LeetCode724FindPivotIndex\LeetCode724FindPivotIndex\bin\Debug\LeetCode724FindPivotIndex.exe
+C:\Users\user\Desktop\LeetCode724FindPivotIndex\LeetCode724FindPivotIndex\bin\Debug\LeetCode724FindPivotIndex.pdb
+C:\Users\user\Desktop\LeetCode724FindPivotIndex\LeetCode724FindPivotIndex\obj\Debug\LeetCode724FindPivotIndex.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode724FindPivotIndex\LeetCode724FindPivotIndex\obj\Debug\LeetCode724FindPivotIndex.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode724FindPivotIndex\LeetCode724FindPivotIndex\obj\Debug\LeetCode724FindPivotIndex.exe
+C:\Users\user\Desktop\LeetCode724FindPivotIndex\LeetCode724FindPivotIndex\obj\Debug\LeetCode724FindPivotIndex.pdb

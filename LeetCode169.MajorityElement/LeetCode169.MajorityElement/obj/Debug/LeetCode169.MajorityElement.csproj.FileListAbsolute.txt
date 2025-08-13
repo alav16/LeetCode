@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode169.MajorityElement\LeetCode169.MajorityElement\bin\Debug\LeetCode169.MajorityElement.exe.config
+C:\Users\user\Desktop\LeetCode169.MajorityElement\LeetCode169.MajorityElement\bin\Debug\LeetCode169.MajorityElement.exe
+C:\Users\user\Desktop\LeetCode169.MajorityElement\LeetCode169.MajorityElement\bin\Debug\LeetCode169.MajorityElement.pdb
+C:\Users\user\Desktop\LeetCode169.MajorityElement\LeetCode169.MajorityElement\obj\Debug\LeetCode169.MajorityElement.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode169.MajorityElement\LeetCode169.MajorityElement\obj\Debug\LeetCode169.MajorityElement.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode169.MajorityElement\LeetCode169.MajorityElement\obj\Debug\LeetCode169.MajorityElement.exe
+C:\Users\user\Desktop\LeetCode169.MajorityElement\LeetCode169.MajorityElement\obj\Debug\LeetCode169.MajorityElement.pdb

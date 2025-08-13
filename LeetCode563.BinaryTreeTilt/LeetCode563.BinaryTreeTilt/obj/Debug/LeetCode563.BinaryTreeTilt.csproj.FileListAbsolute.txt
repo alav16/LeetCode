@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode563.BinaryTreeTilt\LeetCode563.BinaryTreeTilt\bin\Debug\LeetCode563.BinaryTreeTilt.exe.config
+C:\Users\user\Desktop\LeetCode563.BinaryTreeTilt\LeetCode563.BinaryTreeTilt\bin\Debug\LeetCode563.BinaryTreeTilt.exe
+C:\Users\user\Desktop\LeetCode563.BinaryTreeTilt\LeetCode563.BinaryTreeTilt\bin\Debug\LeetCode563.BinaryTreeTilt.pdb
+C:\Users\user\Desktop\LeetCode563.BinaryTreeTilt\LeetCode563.BinaryTreeTilt\obj\Debug\LeetCode563.BinaryTreeTilt.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode563.BinaryTreeTilt\LeetCode563.BinaryTreeTilt\obj\Debug\LeetCode563.BinaryTreeTilt.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode563.BinaryTreeTilt\LeetCode563.BinaryTreeTilt\obj\Debug\LeetCode563.BinaryTreeTilt.exe
+C:\Users\user\Desktop\LeetCode563.BinaryTreeTilt\LeetCode563.BinaryTreeTilt\obj\Debug\LeetCode563.BinaryTreeTilt.pdb

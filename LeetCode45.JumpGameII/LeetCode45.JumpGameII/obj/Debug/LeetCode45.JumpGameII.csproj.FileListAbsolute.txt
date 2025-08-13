@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode45.JumpGameII\LeetCode45.JumpGameII\bin\Debug\LeetCode45.JumpGameII.exe.config
+C:\Users\user\Desktop\LeetCode45.JumpGameII\LeetCode45.JumpGameII\bin\Debug\LeetCode45.JumpGameII.exe
+C:\Users\user\Desktop\LeetCode45.JumpGameII\LeetCode45.JumpGameII\bin\Debug\LeetCode45.JumpGameII.pdb
+C:\Users\user\Desktop\LeetCode45.JumpGameII\LeetCode45.JumpGameII\obj\Debug\LeetCode45.JumpGameII.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode45.JumpGameII\LeetCode45.JumpGameII\obj\Debug\LeetCode45.JumpGameII.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode45.JumpGameII\LeetCode45.JumpGameII\obj\Debug\LeetCode45.JumpGameII.exe
+C:\Users\user\Desktop\LeetCode45.JumpGameII\LeetCode45.JumpGameII\obj\Debug\LeetCode45.JumpGameII.pdb

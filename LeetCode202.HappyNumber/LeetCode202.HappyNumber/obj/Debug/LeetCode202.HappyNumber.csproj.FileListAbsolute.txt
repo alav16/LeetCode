@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode202.HappyNumber\LeetCode202.HappyNumber\bin\Debug\LeetCode202.HappyNumber.exe.config
+C:\Users\user\Desktop\LeetCode202.HappyNumber\LeetCode202.HappyNumber\bin\Debug\LeetCode202.HappyNumber.exe
+C:\Users\user\Desktop\LeetCode202.HappyNumber\LeetCode202.HappyNumber\bin\Debug\LeetCode202.HappyNumber.pdb
+C:\Users\user\Desktop\LeetCode202.HappyNumber\LeetCode202.HappyNumber\obj\Debug\LeetCode202.HappyNumber.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode202.HappyNumber\LeetCode202.HappyNumber\obj\Debug\LeetCode202.HappyNumber.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode202.HappyNumber\LeetCode202.HappyNumber\obj\Debug\LeetCode202.HappyNumber.exe
+C:\Users\user\Desktop\LeetCode202.HappyNumber\LeetCode202.HappyNumber\obj\Debug\LeetCode202.HappyNumber.pdb

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode122.BestTimetoBuyandSellStockII\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E490AC53-A8F8-4E3C-9B6F-26A2934075A2}|LeetCode122.BestTimetoBuyandSellStockII\\LeetCode122.BestTimetoBuyandSellStockII.csproj|c:\\users\\user\\desktop\\leetcode122.besttimetobuyandsellstockii\\leetcode122.besttimetobuyandsellstockii\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E490AC53-A8F8-4E3C-9B6F-26A2934075A2}|LeetCode122.BestTimetoBuyandSellStockII\\LeetCode122.BestTimetoBuyandSellStockII.csproj|solutionrelative:leetcode122.besttimetobuyandsellstockii\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode122.BestTimetoBuyandSellStockII\\LeetCode122.BestTimetoBuyandSellStockII\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode122.BestTimetoBuyandSellStockII\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode122.BestTimetoBuyandSellStockII\\LeetCode122.BestTimetoBuyandSellStockII\\Program.cs*",
+              "RelativeToolTip": "LeetCode122.BestTimetoBuyandSellStockII\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T10:15:38.062Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

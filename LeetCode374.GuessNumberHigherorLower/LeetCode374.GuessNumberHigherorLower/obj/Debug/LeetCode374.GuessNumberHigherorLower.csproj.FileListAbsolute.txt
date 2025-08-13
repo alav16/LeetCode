@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode374.GuessNumberHigherorLower\LeetCode374.GuessNumberHigherorLower\bin\Debug\LeetCode374.GuessNumberHigherorLower.exe.config
+C:\Users\user\Desktop\LeetCode374.GuessNumberHigherorLower\LeetCode374.GuessNumberHigherorLower\bin\Debug\LeetCode374.GuessNumberHigherorLower.exe
+C:\Users\user\Desktop\LeetCode374.GuessNumberHigherorLower\LeetCode374.GuessNumberHigherorLower\bin\Debug\LeetCode374.GuessNumberHigherorLower.pdb
+C:\Users\user\Desktop\LeetCode374.GuessNumberHigherorLower\LeetCode374.GuessNumberHigherorLower\obj\Debug\LeetCode374.GuessNumberHigherorLower.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode374.GuessNumberHigherorLower\LeetCode374.GuessNumberHigherorLower\obj\Debug\LeetCode374.GuessNumberHigherorLower.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode374.GuessNumberHigherorLower\LeetCode374.GuessNumberHigherorLower\obj\Debug\LeetCode374.GuessNumberHigherorLower.exe
+C:\Users\user\Desktop\LeetCode374.GuessNumberHigherorLower\LeetCode374.GuessNumberHigherorLower\obj\Debug\LeetCode374.GuessNumberHigherorLower.pdb

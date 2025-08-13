@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode20.ValidParentheses\LeetCode20.ValidParentheses\bin\Debug\LeetCode20.ValidParentheses.exe.config
+C:\Users\user\Desktop\LeetCode20.ValidParentheses\LeetCode20.ValidParentheses\bin\Debug\LeetCode20.ValidParentheses.exe
+C:\Users\user\Desktop\LeetCode20.ValidParentheses\LeetCode20.ValidParentheses\bin\Debug\LeetCode20.ValidParentheses.pdb
+C:\Users\user\Desktop\LeetCode20.ValidParentheses\LeetCode20.ValidParentheses\obj\Debug\LeetCode20.ValidParentheses.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode20.ValidParentheses\LeetCode20.ValidParentheses\obj\Debug\LeetCode20.ValidParentheses.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode20.ValidParentheses\LeetCode20.ValidParentheses\obj\Debug\LeetCode20.ValidParentheses.exe
+C:\Users\user\Desktop\LeetCode20.ValidParentheses\LeetCode20.ValidParentheses\obj\Debug\LeetCode20.ValidParentheses.pdb

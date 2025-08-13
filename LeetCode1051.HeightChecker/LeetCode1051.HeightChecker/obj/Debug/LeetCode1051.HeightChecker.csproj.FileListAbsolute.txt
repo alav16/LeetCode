@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode1051.HeightChecker\LeetCode1051.HeightChecker\bin\Debug\LeetCode1051.HeightChecker.exe.config
+C:\Users\user\Desktop\LeetCode1051.HeightChecker\LeetCode1051.HeightChecker\bin\Debug\LeetCode1051.HeightChecker.exe
+C:\Users\user\Desktop\LeetCode1051.HeightChecker\LeetCode1051.HeightChecker\bin\Debug\LeetCode1051.HeightChecker.pdb
+C:\Users\user\Desktop\LeetCode1051.HeightChecker\LeetCode1051.HeightChecker\obj\Debug\LeetCode1051.HeightChecker.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode1051.HeightChecker\LeetCode1051.HeightChecker\obj\Debug\LeetCode1051.HeightChecker.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode1051.HeightChecker\LeetCode1051.HeightChecker\obj\Debug\LeetCode1051.HeightChecker.exe
+C:\Users\user\Desktop\LeetCode1051.HeightChecker\LeetCode1051.HeightChecker\obj\Debug\LeetCode1051.HeightChecker.pdb

@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode450.DeleteNodeinaBST\LeetCode450.DeleteNodeinaBST\bin\Debug\LeetCode450.DeleteNodeinaBST.exe.config
+C:\Users\user\Desktop\LeetCode450.DeleteNodeinaBST\LeetCode450.DeleteNodeinaBST\bin\Debug\LeetCode450.DeleteNodeinaBST.exe
+C:\Users\user\Desktop\LeetCode450.DeleteNodeinaBST\LeetCode450.DeleteNodeinaBST\bin\Debug\LeetCode450.DeleteNodeinaBST.pdb
+C:\Users\user\Desktop\LeetCode450.DeleteNodeinaBST\LeetCode450.DeleteNodeinaBST\obj\Debug\LeetCode450.DeleteNodeinaBST.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode450.DeleteNodeinaBST\LeetCode450.DeleteNodeinaBST\obj\Debug\LeetCode450.DeleteNodeinaBST.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode450.DeleteNodeinaBST\LeetCode450.DeleteNodeinaBST\obj\Debug\LeetCode450.DeleteNodeinaBST.exe
+C:\Users\user\Desktop\LeetCode450.DeleteNodeinaBST\LeetCode450.DeleteNodeinaBST\obj\Debug\LeetCode450.DeleteNodeinaBST.pdb

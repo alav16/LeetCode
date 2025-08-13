@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode104.MaximumDepthofBinaryTree\LeetCode104.MaximumDepthofBinaryTree\bin\Debug\LeetCode104.MaximumDepthofBinaryTree.exe.config
+C:\Users\user\Desktop\LeetCode104.MaximumDepthofBinaryTree\LeetCode104.MaximumDepthofBinaryTree\bin\Debug\LeetCode104.MaximumDepthofBinaryTree.exe
+C:\Users\user\Desktop\LeetCode104.MaximumDepthofBinaryTree\LeetCode104.MaximumDepthofBinaryTree\bin\Debug\LeetCode104.MaximumDepthofBinaryTree.pdb
+C:\Users\user\Desktop\LeetCode104.MaximumDepthofBinaryTree\LeetCode104.MaximumDepthofBinaryTree\obj\Debug\LeetCode104.MaximumDepthofBinaryTree.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode104.MaximumDepthofBinaryTree\LeetCode104.MaximumDepthofBinaryTree\obj\Debug\LeetCode104.MaximumDepthofBinaryTree.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode104.MaximumDepthofBinaryTree\LeetCode104.MaximumDepthofBinaryTree\obj\Debug\LeetCode104.MaximumDepthofBinaryTree.exe
+C:\Users\user\Desktop\LeetCode104.MaximumDepthofBinaryTree\LeetCode104.MaximumDepthofBinaryTree\obj\Debug\LeetCode104.MaximumDepthofBinaryTree.pdb

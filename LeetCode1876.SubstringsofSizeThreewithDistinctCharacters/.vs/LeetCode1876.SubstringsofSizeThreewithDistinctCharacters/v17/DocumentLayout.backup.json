@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode1876.SubstringsofSizeThreewithDistinctCharacters\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C499BD8B-6412-4E0A-A747-C8481D431244}|LeetCode1876.SubstringsofSizeThreewithDistinctCharacters\\LeetCode1876.SubstringsofSizeThreewithDistinctCharacters.csproj|c:\\users\\user\\desktop\\leetcode1876.substringsofsizethreewithdistinctcharacters\\leetcode1876.substringsofsizethreewithdistinctcharacters\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C499BD8B-6412-4E0A-A747-C8481D431244}|LeetCode1876.SubstringsofSizeThreewithDistinctCharacters\\LeetCode1876.SubstringsofSizeThreewithDistinctCharacters.csproj|solutionrelative:leetcode1876.substringsofsizethreewithdistinctcharacters\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode1876.SubstringsofSizeThreewithDistinctCharacters\\LeetCode1876.SubstringsofSizeThreewithDistinctCharacters\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode1876.SubstringsofSizeThreewithDistinctCharacters\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode1876.SubstringsofSizeThreewithDistinctCharacters\\LeetCode1876.SubstringsofSizeThreewithDistinctCharacters\\Program.cs*",
+              "RelativeToolTip": "LeetCode1876.SubstringsofSizeThreewithDistinctCharacters\\Program.cs*",
+              "ViewState": "AgIAADsAAAAAAAAAAAAUwEIAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T21:23:35.639Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

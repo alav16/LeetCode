@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode165.CompareVersionNumbers\LeetCode165.CompareVersionNumbers\bin\Debug\LeetCode165.CompareVersionNumbers.exe.config
+C:\Users\user\Desktop\LeetCode165.CompareVersionNumbers\LeetCode165.CompareVersionNumbers\bin\Debug\LeetCode165.CompareVersionNumbers.exe
+C:\Users\user\Desktop\LeetCode165.CompareVersionNumbers\LeetCode165.CompareVersionNumbers\bin\Debug\LeetCode165.CompareVersionNumbers.pdb
+C:\Users\user\Desktop\LeetCode165.CompareVersionNumbers\LeetCode165.CompareVersionNumbers\obj\Debug\LeetCode165.CompareVersionNumbers.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode165.CompareVersionNumbers\LeetCode165.CompareVersionNumbers\obj\Debug\LeetCode165.CompareVersionNumbers.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode165.CompareVersionNumbers\LeetCode165.CompareVersionNumbers\obj\Debug\LeetCode165.CompareVersionNumbers.exe
+C:\Users\user\Desktop\LeetCode165.CompareVersionNumbers\LeetCode165.CompareVersionNumbers\obj\Debug\LeetCode165.CompareVersionNumbers.pdb

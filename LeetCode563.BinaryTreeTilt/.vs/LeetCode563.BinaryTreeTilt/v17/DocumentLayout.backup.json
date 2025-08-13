@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode563.BinaryTreeTilt\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C31D83E-CD99-4B99-833F-D31244C017F8}|LeetCode563.BinaryTreeTilt\\LeetCode563.BinaryTreeTilt.csproj|c:\\users\\user\\desktop\\leetcode563.binarytreetilt\\leetcode563.binarytreetilt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C31D83E-CD99-4B99-833F-D31244C017F8}|LeetCode563.BinaryTreeTilt\\LeetCode563.BinaryTreeTilt.csproj|solutionrelative:leetcode563.binarytreetilt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode563.BinaryTreeTilt\\LeetCode563.BinaryTreeTilt\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode563.BinaryTreeTilt\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode563.BinaryTreeTilt\\LeetCode563.BinaryTreeTilt\\Program.cs*",
+              "RelativeToolTip": "LeetCode563.BinaryTreeTilt\\Program.cs*",
+              "ViewState": "AgIAABcAAAAAAAAAAAA3wDYAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T19:10:48.234Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

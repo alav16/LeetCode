@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode24.SwapNodesinPairs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{46A7880D-FABE-413F-BF5D-F670FB165716}|LeetCode24.SwapNodesinPairs\\LeetCode24.SwapNodesinPairs.csproj|c:\\users\\user\\desktop\\leetcode24.swapnodesinpairs\\leetcode24.swapnodesinpairs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A7880D-FABE-413F-BF5D-F670FB165716}|LeetCode24.SwapNodesinPairs\\LeetCode24.SwapNodesinPairs.csproj|solutionrelative:leetcode24.swapnodesinpairs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode24.SwapNodesinPairs\\LeetCode24.SwapNodesinPairs\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode24.SwapNodesinPairs\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode24.SwapNodesinPairs\\LeetCode24.SwapNodesinPairs\\Program.cs*",
+              "RelativeToolTip": "LeetCode24.SwapNodesinPairs\\Program.cs*",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwEAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T07:05:06.373Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode118Pascal'sTriangle\LeetCode118Pascal'sTriangle\bin\Debug\LeetCode118Pascal'sTriangle.exe.config
+C:\Users\user\Desktop\LeetCode118Pascal'sTriangle\LeetCode118Pascal'sTriangle\bin\Debug\LeetCode118Pascal'sTriangle.exe
+C:\Users\user\Desktop\LeetCode118Pascal'sTriangle\LeetCode118Pascal'sTriangle\bin\Debug\LeetCode118Pascal'sTriangle.pdb
+C:\Users\user\Desktop\LeetCode118Pascal'sTriangle\LeetCode118Pascal'sTriangle\obj\Debug\LeetCode118Pascal'sTriangle.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode118Pascal'sTriangle\LeetCode118Pascal'sTriangle\obj\Debug\LeetCode118Pascal'sTriangle.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode118Pascal'sTriangle\LeetCode118Pascal'sTriangle\obj\Debug\LeetCode118Pascal'sTriangle.exe
+C:\Users\user\Desktop\LeetCode118Pascal'sTriangle\LeetCode118Pascal'sTriangle\obj\Debug\LeetCode118Pascal'sTriangle.pdb

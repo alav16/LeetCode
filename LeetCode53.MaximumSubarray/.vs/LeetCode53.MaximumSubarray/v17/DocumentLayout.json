@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode53.MaximumSubarray\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9BF0ADFB-A056-4A58-9E45-D3D207FBA6FA}|LeetCode53.MaximumSubarray\\LeetCode53.MaximumSubarray.csproj|c:\\users\\user\\desktop\\leetcode53.maximumsubarray\\leetcode53.maximumsubarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BF0ADFB-A056-4A58-9E45-D3D207FBA6FA}|LeetCode53.MaximumSubarray\\LeetCode53.MaximumSubarray.csproj|solutionrelative:leetcode53.maximumsubarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode53.MaximumSubarray\\LeetCode53.MaximumSubarray\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode53.MaximumSubarray\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode53.MaximumSubarray\\LeetCode53.MaximumSubarray\\Program.cs",
+              "RelativeToolTip": "LeetCode53.MaximumSubarray\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T07:27:49.821Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

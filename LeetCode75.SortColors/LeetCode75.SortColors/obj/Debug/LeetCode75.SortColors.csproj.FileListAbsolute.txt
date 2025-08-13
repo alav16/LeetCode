@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode75.SortColors\LeetCode75.SortColors\bin\Debug\LeetCode75.SortColors.exe.config
+C:\Users\user\Desktop\LeetCode75.SortColors\LeetCode75.SortColors\bin\Debug\LeetCode75.SortColors.exe
+C:\Users\user\Desktop\LeetCode75.SortColors\LeetCode75.SortColors\bin\Debug\LeetCode75.SortColors.pdb
+C:\Users\user\Desktop\LeetCode75.SortColors\LeetCode75.SortColors\obj\Debug\LeetCode75.SortColors.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode75.SortColors\LeetCode75.SortColors\obj\Debug\LeetCode75.SortColors.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode75.SortColors\LeetCode75.SortColors\obj\Debug\LeetCode75.SortColors.exe
+C:\Users\user\Desktop\LeetCode75.SortColors\LeetCode75.SortColors\obj\Debug\LeetCode75.SortColors.pdb

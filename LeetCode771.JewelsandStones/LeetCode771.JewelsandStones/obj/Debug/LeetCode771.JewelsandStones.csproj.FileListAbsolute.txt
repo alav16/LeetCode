@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode771.JewelsandStones\LeetCode771.JewelsandStones\bin\Debug\LeetCode771.JewelsandStones.exe.config
+C:\Users\user\Desktop\LeetCode771.JewelsandStones\LeetCode771.JewelsandStones\bin\Debug\LeetCode771.JewelsandStones.exe
+C:\Users\user\Desktop\LeetCode771.JewelsandStones\LeetCode771.JewelsandStones\bin\Debug\LeetCode771.JewelsandStones.pdb
+C:\Users\user\Desktop\LeetCode771.JewelsandStones\LeetCode771.JewelsandStones\obj\Debug\LeetCode771.JewelsandStones.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode771.JewelsandStones\LeetCode771.JewelsandStones\obj\Debug\LeetCode771.JewelsandStones.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode771.JewelsandStones\LeetCode771.JewelsandStones\obj\Debug\LeetCode771.JewelsandStones.exe
+C:\Users\user\Desktop\LeetCode771.JewelsandStones\LeetCode771.JewelsandStones\obj\Debug\LeetCode771.JewelsandStones.pdb

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode501.FindModeinBinarySearchTree\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{07BF72C7-1360-472F-84EB-D8B7B9C406E3}|LeetCode501.FindModeinBinarySearchTree\\LeetCode501.FindModeinBinarySearchTree.csproj|c:\\users\\user\\desktop\\leetcode501.findmodeinbinarysearchtree\\leetcode501.findmodeinbinarysearchtree\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07BF72C7-1360-472F-84EB-D8B7B9C406E3}|LeetCode501.FindModeinBinarySearchTree\\LeetCode501.FindModeinBinarySearchTree.csproj|solutionrelative:leetcode501.findmodeinbinarysearchtree\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode501.FindModeinBinarySearchTree\\LeetCode501.FindModeinBinarySearchTree\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode501.FindModeinBinarySearchTree\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode501.FindModeinBinarySearchTree\\LeetCode501.FindModeinBinarySearchTree\\Program.cs",
+              "RelativeToolTip": "LeetCode501.FindModeinBinarySearchTree\\Program.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwA4AAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T14:04:07.533Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

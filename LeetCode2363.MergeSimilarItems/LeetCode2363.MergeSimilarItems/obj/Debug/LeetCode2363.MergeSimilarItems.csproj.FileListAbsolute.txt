@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode2363.MergeSimilarItems\LeetCode2363.MergeSimilarItems\obj\Debug\LeetCode2363.MergeSimilarItems.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode2363.MergeSimilarItems\LeetCode2363.MergeSimilarItems\obj\Debug\LeetCode2363.MergeSimilarItems.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode2363.MergeSimilarItems\LeetCode2363.MergeSimilarItems\bin\Debug\LeetCode2363.MergeSimilarItems.exe.config
+C:\Users\user\Desktop\LeetCode2363.MergeSimilarItems\LeetCode2363.MergeSimilarItems\bin\Debug\LeetCode2363.MergeSimilarItems.exe
+C:\Users\user\Desktop\LeetCode2363.MergeSimilarItems\LeetCode2363.MergeSimilarItems\bin\Debug\LeetCode2363.MergeSimilarItems.pdb
+C:\Users\user\Desktop\LeetCode2363.MergeSimilarItems\LeetCode2363.MergeSimilarItems\obj\Debug\LeetCode2363.MergeSimilarItems.exe
+C:\Users\user\Desktop\LeetCode2363.MergeSimilarItems\LeetCode2363.MergeSimilarItems\obj\Debug\LeetCode2363.MergeSimilarItems.pdb

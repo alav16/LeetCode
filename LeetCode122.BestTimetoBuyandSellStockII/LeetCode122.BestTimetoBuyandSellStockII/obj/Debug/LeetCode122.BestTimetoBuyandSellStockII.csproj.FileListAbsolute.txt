@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode122.BestTimetoBuyandSellStockII\LeetCode122.BestTimetoBuyandSellStockII\bin\Debug\LeetCode122.BestTimetoBuyandSellStockII.exe.config
+C:\Users\user\Desktop\LeetCode122.BestTimetoBuyandSellStockII\LeetCode122.BestTimetoBuyandSellStockII\bin\Debug\LeetCode122.BestTimetoBuyandSellStockII.exe
+C:\Users\user\Desktop\LeetCode122.BestTimetoBuyandSellStockII\LeetCode122.BestTimetoBuyandSellStockII\bin\Debug\LeetCode122.BestTimetoBuyandSellStockII.pdb
+C:\Users\user\Desktop\LeetCode122.BestTimetoBuyandSellStockII\LeetCode122.BestTimetoBuyandSellStockII\obj\Debug\LeetCode122.BestTimetoBuyandSellStockII.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode122.BestTimetoBuyandSellStockII\LeetCode122.BestTimetoBuyandSellStockII\obj\Debug\LeetCode122.BestTimetoBuyandSellStockII.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode122.BestTimetoBuyandSellStockII\LeetCode122.BestTimetoBuyandSellStockII\obj\Debug\LeetCode122.BestTimetoBuyandSellStockII.exe
+C:\Users\user\Desktop\LeetCode122.BestTimetoBuyandSellStockII\LeetCode122.BestTimetoBuyandSellStockII\obj\Debug\LeetCode122.BestTimetoBuyandSellStockII.pdb

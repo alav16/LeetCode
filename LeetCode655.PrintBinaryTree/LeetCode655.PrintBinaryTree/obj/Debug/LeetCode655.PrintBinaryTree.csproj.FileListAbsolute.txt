@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode655.PrintBinaryTree\LeetCode655.PrintBinaryTree\bin\Debug\LeetCode655.PrintBinaryTree.exe.config
+C:\Users\user\Desktop\LeetCode655.PrintBinaryTree\LeetCode655.PrintBinaryTree\bin\Debug\LeetCode655.PrintBinaryTree.exe
+C:\Users\user\Desktop\LeetCode655.PrintBinaryTree\LeetCode655.PrintBinaryTree\bin\Debug\LeetCode655.PrintBinaryTree.pdb
+C:\Users\user\Desktop\LeetCode655.PrintBinaryTree\LeetCode655.PrintBinaryTree\obj\Debug\LeetCode655.PrintBinaryTree.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode655.PrintBinaryTree\LeetCode655.PrintBinaryTree\obj\Debug\LeetCode655.PrintBinaryTree.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode655.PrintBinaryTree\LeetCode655.PrintBinaryTree\obj\Debug\LeetCode655.PrintBinaryTree.exe
+C:\Users\user\Desktop\LeetCode655.PrintBinaryTree\LeetCode655.PrintBinaryTree\obj\Debug\LeetCode655.PrintBinaryTree.pdb

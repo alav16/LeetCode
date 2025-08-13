@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode13.RomantoInteger\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A525FA60-0ED0-47D2-8402-00964F4F6FC9}|LeetCode13.RomantoInteger\\LeetCode13.RomantoInteger.csproj|c:\\users\\user\\desktop\\leetcode13.romantointeger\\leetcode13.romantointeger\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A525FA60-0ED0-47D2-8402-00964F4F6FC9}|LeetCode13.RomantoInteger\\LeetCode13.RomantoInteger.csproj|solutionrelative:leetcode13.romantointeger\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode13.RomantoInteger\\LeetCode13.RomantoInteger\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode13.RomantoInteger\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode13.RomantoInteger\\LeetCode13.RomantoInteger\\Program.cs",
+              "RelativeToolTip": "LeetCode13.RomantoInteger\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwBMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-09T12:45:16.59Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

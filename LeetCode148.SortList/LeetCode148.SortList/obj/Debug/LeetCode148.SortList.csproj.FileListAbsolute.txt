@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode148.SortList\LeetCode148.SortList\bin\Debug\LeetCode148.SortList.exe.config
+C:\Users\user\Desktop\LeetCode148.SortList\LeetCode148.SortList\bin\Debug\LeetCode148.SortList.exe
+C:\Users\user\Desktop\LeetCode148.SortList\LeetCode148.SortList\bin\Debug\LeetCode148.SortList.pdb
+C:\Users\user\Desktop\LeetCode148.SortList\LeetCode148.SortList\obj\Debug\LeetCode148.SortList.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode148.SortList\LeetCode148.SortList\obj\Debug\LeetCode148.SortList.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode148.SortList\LeetCode148.SortList\obj\Debug\LeetCode148.SortList.exe
+C:\Users\user\Desktop\LeetCode148.SortList\LeetCode148.SortList\obj\Debug\LeetCode148.SortList.pdb

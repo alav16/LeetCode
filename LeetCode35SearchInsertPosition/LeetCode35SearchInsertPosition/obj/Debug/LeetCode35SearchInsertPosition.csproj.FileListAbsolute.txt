@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode35SearchInsertPosition\LeetCode35SearchInsertPosition\bin\Debug\LeetCode35SearchInsertPosition.exe.config
+C:\Users\user\Desktop\LeetCode35SearchInsertPosition\LeetCode35SearchInsertPosition\bin\Debug\LeetCode35SearchInsertPosition.exe
+C:\Users\user\Desktop\LeetCode35SearchInsertPosition\LeetCode35SearchInsertPosition\bin\Debug\LeetCode35SearchInsertPosition.pdb
+C:\Users\user\Desktop\LeetCode35SearchInsertPosition\LeetCode35SearchInsertPosition\obj\Debug\LeetCode35SearchInsertPosition.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode35SearchInsertPosition\LeetCode35SearchInsertPosition\obj\Debug\LeetCode35SearchInsertPosition.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode35SearchInsertPosition\LeetCode35SearchInsertPosition\obj\Debug\LeetCode35SearchInsertPosition.exe
+C:\Users\user\Desktop\LeetCode35SearchInsertPosition\LeetCode35SearchInsertPosition\obj\Debug\LeetCode35SearchInsertPosition.pdb

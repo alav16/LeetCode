@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode503.NextGreaterElementII\LeetCode503.NextGreaterElementII\bin\Debug\LeetCode503.NextGreaterElementII.exe.config
+C:\Users\user\Desktop\LeetCode503.NextGreaterElementII\LeetCode503.NextGreaterElementII\bin\Debug\LeetCode503.NextGreaterElementII.exe
+C:\Users\user\Desktop\LeetCode503.NextGreaterElementII\LeetCode503.NextGreaterElementII\bin\Debug\LeetCode503.NextGreaterElementII.pdb
+C:\Users\user\Desktop\LeetCode503.NextGreaterElementII\LeetCode503.NextGreaterElementII\obj\Debug\LeetCode503.NextGreaterElementII.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode503.NextGreaterElementII\LeetCode503.NextGreaterElementII\obj\Debug\LeetCode503.NextGreaterElementII.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode503.NextGreaterElementII\LeetCode503.NextGreaterElementII\obj\Debug\LeetCode503.NextGreaterElementII.exe
+C:\Users\user\Desktop\LeetCode503.NextGreaterElementII\LeetCode503.NextGreaterElementII\obj\Debug\LeetCode503.NextGreaterElementII.pdb

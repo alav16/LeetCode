@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode442.FindAllDuplicatesinanArray\LeetCode442.FindAllDuplicatesinanArray\bin\Debug\LeetCode442.FindAllDuplicatesinanArray.exe.config
+C:\Users\user\Desktop\LeetCode442.FindAllDuplicatesinanArray\LeetCode442.FindAllDuplicatesinanArray\bin\Debug\LeetCode442.FindAllDuplicatesinanArray.exe
+C:\Users\user\Desktop\LeetCode442.FindAllDuplicatesinanArray\LeetCode442.FindAllDuplicatesinanArray\bin\Debug\LeetCode442.FindAllDuplicatesinanArray.pdb
+C:\Users\user\Desktop\LeetCode442.FindAllDuplicatesinanArray\LeetCode442.FindAllDuplicatesinanArray\obj\Debug\LeetCode442.FindAllDuplicatesinanArray.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode442.FindAllDuplicatesinanArray\LeetCode442.FindAllDuplicatesinanArray\obj\Debug\LeetCode442.FindAllDuplicatesinanArray.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode442.FindAllDuplicatesinanArray\LeetCode442.FindAllDuplicatesinanArray\obj\Debug\LeetCode442.FindAllDuplicatesinanArray.exe
+C:\Users\user\Desktop\LeetCode442.FindAllDuplicatesinanArray\LeetCode442.FindAllDuplicatesinanArray\obj\Debug\LeetCode442.FindAllDuplicatesinanArray.pdb

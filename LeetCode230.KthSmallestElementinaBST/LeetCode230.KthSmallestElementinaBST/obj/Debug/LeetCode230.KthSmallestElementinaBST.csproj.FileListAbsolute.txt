@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode230.KthSmallestElementinaBST\LeetCode230.KthSmallestElementinaBST\bin\Debug\LeetCode230.KthSmallestElementinaBST.exe.config
+C:\Users\user\Desktop\LeetCode230.KthSmallestElementinaBST\LeetCode230.KthSmallestElementinaBST\bin\Debug\LeetCode230.KthSmallestElementinaBST.exe
+C:\Users\user\Desktop\LeetCode230.KthSmallestElementinaBST\LeetCode230.KthSmallestElementinaBST\bin\Debug\LeetCode230.KthSmallestElementinaBST.pdb
+C:\Users\user\Desktop\LeetCode230.KthSmallestElementinaBST\LeetCode230.KthSmallestElementinaBST\obj\Debug\LeetCode230.KthSmallestElementinaBST.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode230.KthSmallestElementinaBST\LeetCode230.KthSmallestElementinaBST\obj\Debug\LeetCode230.KthSmallestElementinaBST.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode230.KthSmallestElementinaBST\LeetCode230.KthSmallestElementinaBST\obj\Debug\LeetCode230.KthSmallestElementinaBST.exe
+C:\Users\user\Desktop\LeetCode230.KthSmallestElementinaBST\LeetCode230.KthSmallestElementinaBST\obj\Debug\LeetCode230.KthSmallestElementinaBST.pdb

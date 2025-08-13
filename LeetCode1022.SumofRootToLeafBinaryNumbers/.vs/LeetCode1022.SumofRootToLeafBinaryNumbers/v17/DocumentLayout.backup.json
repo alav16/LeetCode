@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode1022.SumofRootToLeafBinaryNumbers\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D986F5E9-5B55-4168-A2AA-2832AB558E2E}|LeetCode1022.SumofRootToLeafBinaryNumbers\\LeetCode1022.SumofRootToLeafBinaryNumbers.csproj|c:\\users\\user\\desktop\\leetcode1022.sumofroottoleafbinarynumbers\\leetcode1022.sumofroottoleafbinarynumbers\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D986F5E9-5B55-4168-A2AA-2832AB558E2E}|LeetCode1022.SumofRootToLeafBinaryNumbers\\LeetCode1022.SumofRootToLeafBinaryNumbers.csproj|solutionrelative:leetcode1022.sumofroottoleafbinarynumbers\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode1022.SumofRootToLeafBinaryNumbers\\LeetCode1022.SumofRootToLeafBinaryNumbers\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode1022.SumofRootToLeafBinaryNumbers\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode1022.SumofRootToLeafBinaryNumbers\\LeetCode1022.SumofRootToLeafBinaryNumbers\\Program.cs*",
+              "RelativeToolTip": "LeetCode1022.SumofRootToLeafBinaryNumbers\\Program.cs*",
+              "ViewState": "AgIAACIAAAAAAAAAAAAYwDwAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T21:04:31.473Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

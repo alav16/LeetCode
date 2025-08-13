@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode232.ImplementQueueusingStacks\LeetCode232.ImplementQueueusingStacks\bin\Debug\LeetCode232.ImplementQueueusingStacks.exe.config
+C:\Users\user\Desktop\LeetCode232.ImplementQueueusingStacks\LeetCode232.ImplementQueueusingStacks\bin\Debug\LeetCode232.ImplementQueueusingStacks.exe
+C:\Users\user\Desktop\LeetCode232.ImplementQueueusingStacks\LeetCode232.ImplementQueueusingStacks\bin\Debug\LeetCode232.ImplementQueueusingStacks.pdb
+C:\Users\user\Desktop\LeetCode232.ImplementQueueusingStacks\LeetCode232.ImplementQueueusingStacks\obj\Debug\LeetCode232.ImplementQueueusingStacks.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode232.ImplementQueueusingStacks\LeetCode232.ImplementQueueusingStacks\obj\Debug\LeetCode232.ImplementQueueusingStacks.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode232.ImplementQueueusingStacks\LeetCode232.ImplementQueueusingStacks\obj\Debug\LeetCode232.ImplementQueueusingStacks.exe
+C:\Users\user\Desktop\LeetCode232.ImplementQueueusingStacks\LeetCode232.ImplementQueueusingStacks\obj\Debug\LeetCode232.ImplementQueueusingStacks.pdb

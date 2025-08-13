@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode199.BinaryTreeRightSideView\LeetCode199.BinaryTreeRightSideView\bin\Debug\LeetCode199.BinaryTreeRightSideView.exe.config
+C:\Users\user\Desktop\LeetCode199.BinaryTreeRightSideView\LeetCode199.BinaryTreeRightSideView\bin\Debug\LeetCode199.BinaryTreeRightSideView.exe
+C:\Users\user\Desktop\LeetCode199.BinaryTreeRightSideView\LeetCode199.BinaryTreeRightSideView\bin\Debug\LeetCode199.BinaryTreeRightSideView.pdb
+C:\Users\user\Desktop\LeetCode199.BinaryTreeRightSideView\LeetCode199.BinaryTreeRightSideView\obj\Debug\LeetCode199.BinaryTreeRightSideView.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode199.BinaryTreeRightSideView\LeetCode199.BinaryTreeRightSideView\obj\Debug\LeetCode199.BinaryTreeRightSideView.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode199.BinaryTreeRightSideView\LeetCode199.BinaryTreeRightSideView\obj\Debug\LeetCode199.BinaryTreeRightSideView.exe
+C:\Users\user\Desktop\LeetCode199.BinaryTreeRightSideView\LeetCode199.BinaryTreeRightSideView\obj\Debug\LeetCode199.BinaryTreeRightSideView.pdb

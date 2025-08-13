@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode\\LeetCode167Two Sum II - Input Array Is Sorted\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A510BC24-B6D0-4ED4-9457-D14C15A278B0}|LeetCode167Two Sum II - Input Array Is Sorted\\LeetCode167Two Sum II - Input Array Is Sorted.csproj|c:\\users\\user\\desktop\\leetcode\\leetcode167two sum ii - input array is sorted\\leetcode167two sum ii - input array is sorted\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A510BC24-B6D0-4ED4-9457-D14C15A278B0}|LeetCode167Two Sum II - Input Array Is Sorted\\LeetCode167Two Sum II - Input Array Is Sorted.csproj|solutionrelative:leetcode167two sum ii - input array is sorted\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode\\LeetCode167Two Sum II - Input Array Is Sorted\\LeetCode167Two Sum II - Input Array Is Sorted\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode167Two Sum II - Input Array Is Sorted\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode\\LeetCode167Two Sum II - Input Array Is Sorted\\LeetCode167Two Sum II - Input Array Is Sorted\\Program.cs",
+              "RelativeToolTip": "LeetCode167Two Sum II - Input Array Is Sorted\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T05:47:38.583Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

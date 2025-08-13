@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode1022.SumofRootToLeafBinaryNumbers\LeetCode1022.SumofRootToLeafBinaryNumbers\bin\Debug\LeetCode1022.SumofRootToLeafBinaryNumbers.exe.config
+C:\Users\user\Desktop\LeetCode1022.SumofRootToLeafBinaryNumbers\LeetCode1022.SumofRootToLeafBinaryNumbers\bin\Debug\LeetCode1022.SumofRootToLeafBinaryNumbers.exe
+C:\Users\user\Desktop\LeetCode1022.SumofRootToLeafBinaryNumbers\LeetCode1022.SumofRootToLeafBinaryNumbers\bin\Debug\LeetCode1022.SumofRootToLeafBinaryNumbers.pdb
+C:\Users\user\Desktop\LeetCode1022.SumofRootToLeafBinaryNumbers\LeetCode1022.SumofRootToLeafBinaryNumbers\obj\Debug\LeetCode1022.SumofRootToLeafBinaryNumbers.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode1022.SumofRootToLeafBinaryNumbers\LeetCode1022.SumofRootToLeafBinaryNumbers\obj\Debug\LeetCode1022.SumofRootToLeafBinaryNumbers.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode1022.SumofRootToLeafBinaryNumbers\LeetCode1022.SumofRootToLeafBinaryNumbers\obj\Debug\LeetCode1022.SumofRootToLeafBinaryNumbers.exe
+C:\Users\user\Desktop\LeetCode1022.SumofRootToLeafBinaryNumbers\LeetCode1022.SumofRootToLeafBinaryNumbers\obj\Debug\LeetCode1022.SumofRootToLeafBinaryNumbers.pdb

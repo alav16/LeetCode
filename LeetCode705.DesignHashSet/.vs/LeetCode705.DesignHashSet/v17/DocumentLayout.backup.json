@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode705.DesignHashSet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0C2E0F38-79A7-401D-ADDB-74A306C7A94D}|LeetCode705.DesignHashSet\\LeetCode705.DesignHashSet.csproj|c:\\users\\user\\desktop\\leetcode705.designhashset\\leetcode705.designhashset\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C2E0F38-79A7-401D-ADDB-74A306C7A94D}|LeetCode705.DesignHashSet\\LeetCode705.DesignHashSet.csproj|solutionrelative:leetcode705.designhashset\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode705.DesignHashSet\\LeetCode705.DesignHashSet\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode705.DesignHashSet\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode705.DesignHashSet\\LeetCode705.DesignHashSet\\Program.cs",
+              "RelativeToolTip": "LeetCode705.DesignHashSet\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAowC4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T15:41:57.15Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

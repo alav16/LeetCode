@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode215QuickSelect\LeetCode215QuickSelect\bin\Debug\LeetCode215QuickSelect.exe.config
+C:\Users\user\Desktop\LeetCode215QuickSelect\LeetCode215QuickSelect\bin\Debug\LeetCode215QuickSelect.exe
+C:\Users\user\Desktop\LeetCode215QuickSelect\LeetCode215QuickSelect\bin\Debug\LeetCode215QuickSelect.pdb
+C:\Users\user\Desktop\LeetCode215QuickSelect\LeetCode215QuickSelect\obj\Debug\LeetCode215QuickSelect.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode215QuickSelect\LeetCode215QuickSelect\obj\Debug\LeetCode215QuickSelect.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode215QuickSelect\LeetCode215QuickSelect\obj\Debug\LeetCode215QuickSelect.exe
+C:\Users\user\Desktop\LeetCode215QuickSelect\LeetCode215QuickSelect\obj\Debug\LeetCode215QuickSelect.pdb

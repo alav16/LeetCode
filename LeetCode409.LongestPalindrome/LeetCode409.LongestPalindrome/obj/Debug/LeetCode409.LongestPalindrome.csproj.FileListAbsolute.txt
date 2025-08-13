@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode409.LongestPalindrome\LeetCode409.LongestPalindrome\bin\Debug\LeetCode409.LongestPalindrome.exe.config
+C:\Users\user\Desktop\LeetCode409.LongestPalindrome\LeetCode409.LongestPalindrome\bin\Debug\LeetCode409.LongestPalindrome.exe
+C:\Users\user\Desktop\LeetCode409.LongestPalindrome\LeetCode409.LongestPalindrome\bin\Debug\LeetCode409.LongestPalindrome.pdb
+C:\Users\user\Desktop\LeetCode409.LongestPalindrome\LeetCode409.LongestPalindrome\obj\Debug\LeetCode409.LongestPalindrome.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode409.LongestPalindrome\LeetCode409.LongestPalindrome\obj\Debug\LeetCode409.LongestPalindrome.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode409.LongestPalindrome\LeetCode409.LongestPalindrome\obj\Debug\LeetCode409.LongestPalindrome.exe
+C:\Users\user\Desktop\LeetCode409.LongestPalindrome\LeetCode409.LongestPalindrome\obj\Debug\LeetCode409.LongestPalindrome.pdb

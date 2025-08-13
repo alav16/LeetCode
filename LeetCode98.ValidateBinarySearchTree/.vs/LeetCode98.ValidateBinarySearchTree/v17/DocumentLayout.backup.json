@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode98.ValidateBinarySearchTree\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C7BCC102-8618-40ED-8F12-1046810B224A}|LeetCode98.ValidateBinarySearchTree\\LeetCode98.ValidateBinarySearchTree.csproj|c:\\users\\user\\desktop\\leetcode98.validatebinarysearchtree\\leetcode98.validatebinarysearchtree\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7BCC102-8618-40ED-8F12-1046810B224A}|LeetCode98.ValidateBinarySearchTree\\LeetCode98.ValidateBinarySearchTree.csproj|solutionrelative:leetcode98.validatebinarysearchtree\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode98.ValidateBinarySearchTree\\LeetCode98.ValidateBinarySearchTree\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode98.ValidateBinarySearchTree\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode98.ValidateBinarySearchTree\\LeetCode98.ValidateBinarySearchTree\\Program.cs",
+              "RelativeToolTip": "LeetCode98.ValidateBinarySearchTree\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwEcAAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T14:16:09.137Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

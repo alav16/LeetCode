@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode606.ConstructStringfromBinaryTree\LeetCode606.ConstructStringfromBinaryTree\bin\Debug\LeetCode606.ConstructStringfromBinaryTree.exe.config
+C:\Users\user\Desktop\LeetCode606.ConstructStringfromBinaryTree\LeetCode606.ConstructStringfromBinaryTree\bin\Debug\LeetCode606.ConstructStringfromBinaryTree.exe
+C:\Users\user\Desktop\LeetCode606.ConstructStringfromBinaryTree\LeetCode606.ConstructStringfromBinaryTree\bin\Debug\LeetCode606.ConstructStringfromBinaryTree.pdb
+C:\Users\user\Desktop\LeetCode606.ConstructStringfromBinaryTree\LeetCode606.ConstructStringfromBinaryTree\obj\Debug\LeetCode606.ConstructStringfromBinaryTree.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode606.ConstructStringfromBinaryTree\LeetCode606.ConstructStringfromBinaryTree\obj\Debug\LeetCode606.ConstructStringfromBinaryTree.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode606.ConstructStringfromBinaryTree\LeetCode606.ConstructStringfromBinaryTree\obj\Debug\LeetCode606.ConstructStringfromBinaryTree.exe
+C:\Users\user\Desktop\LeetCode606.ConstructStringfromBinaryTree\LeetCode606.ConstructStringfromBinaryTree\obj\Debug\LeetCode606.ConstructStringfromBinaryTree.pdb

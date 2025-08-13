@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode226.InvertBinaryTree\LeetCode226.InvertBinaryTree\bin\Debug\LeetCode226.InvertBinaryTree.exe.config
+C:\Users\user\Desktop\LeetCode226.InvertBinaryTree\LeetCode226.InvertBinaryTree\bin\Debug\LeetCode226.InvertBinaryTree.exe
+C:\Users\user\Desktop\LeetCode226.InvertBinaryTree\LeetCode226.InvertBinaryTree\bin\Debug\LeetCode226.InvertBinaryTree.pdb
+C:\Users\user\Desktop\LeetCode226.InvertBinaryTree\LeetCode226.InvertBinaryTree\obj\Debug\LeetCode226.InvertBinaryTree.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode226.InvertBinaryTree\LeetCode226.InvertBinaryTree\obj\Debug\LeetCode226.InvertBinaryTree.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode226.InvertBinaryTree\LeetCode226.InvertBinaryTree\obj\Debug\LeetCode226.InvertBinaryTree.exe
+C:\Users\user\Desktop\LeetCode226.InvertBinaryTree\LeetCode226.InvertBinaryTree\obj\Debug\LeetCode226.InvertBinaryTree.pdb

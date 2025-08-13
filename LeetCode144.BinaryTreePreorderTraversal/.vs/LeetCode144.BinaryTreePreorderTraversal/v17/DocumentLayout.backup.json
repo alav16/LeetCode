@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode144.BinaryTreePreorderTraversal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4B1B4EC7-39C4-4C18-AC77-C5DB0B1D6503}|LeetCode144.BinaryTreePreorderTraversal\\LeetCode144.BinaryTreePreorderTraversal.csproj|c:\\users\\user\\desktop\\leetcode144.binarytreepreordertraversal\\leetcode144.binarytreepreordertraversal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B1B4EC7-39C4-4C18-AC77-C5DB0B1D6503}|LeetCode144.BinaryTreePreorderTraversal\\LeetCode144.BinaryTreePreorderTraversal.csproj|solutionrelative:leetcode144.binarytreepreordertraversal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode144.BinaryTreePreorderTraversal\\LeetCode144.BinaryTreePreorderTraversal\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode144.BinaryTreePreorderTraversal\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode144.BinaryTreePreorderTraversal\\LeetCode144.BinaryTreePreorderTraversal\\Program.cs*",
+              "RelativeToolTip": "LeetCode144.BinaryTreePreorderTraversal\\Program.cs*",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwB0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T19:32:00.426Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

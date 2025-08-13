@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode124.BinaryTreeMaximumPathSum\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4830EF2-05D2-4B9B-A05A-9D83E7396D41}|LeetCode124.BinaryTreeMaximumPathSum\\LeetCode124.BinaryTreeMaximumPathSum.csproj|c:\\users\\user\\desktop\\leetcode124.binarytreemaximumpathsum\\leetcode124.binarytreemaximumpathsum\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4830EF2-05D2-4B9B-A05A-9D83E7396D41}|LeetCode124.BinaryTreeMaximumPathSum\\LeetCode124.BinaryTreeMaximumPathSum.csproj|solutionrelative:leetcode124.binarytreemaximumpathsum\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode124.BinaryTreeMaximumPathSum\\LeetCode124.BinaryTreeMaximumPathSum\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode124.BinaryTreeMaximumPathSum\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode124.BinaryTreeMaximumPathSum\\LeetCode124.BinaryTreeMaximumPathSum\\Program.cs*",
+              "RelativeToolTip": "LeetCode124.BinaryTreeMaximumPathSum\\Program.cs*",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAAEsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T09:07:40.588Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

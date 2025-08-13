@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode845.LongestMountaininArray\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{75E0E809-FD36-4F91-B014-3792CFABADF8}|LeetCode845.LongestMountaininArray\\LeetCode845.LongestMountaininArray.csproj|c:\\users\\user\\desktop\\leetcode845.longestmountaininarray\\leetcode845.longestmountaininarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75E0E809-FD36-4F91-B014-3792CFABADF8}|LeetCode845.LongestMountaininArray\\LeetCode845.LongestMountaininArray.csproj|solutionrelative:leetcode845.longestmountaininarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode845.LongestMountaininArray\\LeetCode845.LongestMountaininArray\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode845.LongestMountaininArray\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode845.LongestMountaininArray\\LeetCode845.LongestMountaininArray\\Program.cs",
+              "RelativeToolTip": "LeetCode845.LongestMountaininArray\\Program.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowCMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T03:46:19.903Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

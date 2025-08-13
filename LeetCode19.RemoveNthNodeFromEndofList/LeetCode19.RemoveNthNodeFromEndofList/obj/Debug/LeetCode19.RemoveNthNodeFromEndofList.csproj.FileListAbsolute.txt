@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode19.RemoveNthNodeFromEndofList\LeetCode19.RemoveNthNodeFromEndofList\bin\Debug\LeetCode19.RemoveNthNodeFromEndofList.exe.config
+C:\Users\user\Desktop\LeetCode19.RemoveNthNodeFromEndofList\LeetCode19.RemoveNthNodeFromEndofList\bin\Debug\LeetCode19.RemoveNthNodeFromEndofList.exe
+C:\Users\user\Desktop\LeetCode19.RemoveNthNodeFromEndofList\LeetCode19.RemoveNthNodeFromEndofList\bin\Debug\LeetCode19.RemoveNthNodeFromEndofList.pdb
+C:\Users\user\Desktop\LeetCode19.RemoveNthNodeFromEndofList\LeetCode19.RemoveNthNodeFromEndofList\obj\Debug\LeetCode19.RemoveNthNodeFromEndofList.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode19.RemoveNthNodeFromEndofList\LeetCode19.RemoveNthNodeFromEndofList\obj\Debug\LeetCode19.RemoveNthNodeFromEndofList.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode19.RemoveNthNodeFromEndofList\LeetCode19.RemoveNthNodeFromEndofList\obj\Debug\LeetCode19.RemoveNthNodeFromEndofList.exe
+C:\Users\user\Desktop\LeetCode19.RemoveNthNodeFromEndofList\LeetCode19.RemoveNthNodeFromEndofList\obj\Debug\LeetCode19.RemoveNthNodeFromEndofList.pdb

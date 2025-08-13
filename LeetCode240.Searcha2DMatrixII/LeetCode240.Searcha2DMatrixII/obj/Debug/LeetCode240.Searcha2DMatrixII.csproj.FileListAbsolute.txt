@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode240.Searcha2DMatrixII\LeetCode240.Searcha2DMatrixII\bin\Debug\LeetCode240.Searcha2DMatrixII.exe.config
+C:\Users\user\Desktop\LeetCode240.Searcha2DMatrixII\LeetCode240.Searcha2DMatrixII\bin\Debug\LeetCode240.Searcha2DMatrixII.exe
+C:\Users\user\Desktop\LeetCode240.Searcha2DMatrixII\LeetCode240.Searcha2DMatrixII\bin\Debug\LeetCode240.Searcha2DMatrixII.pdb
+C:\Users\user\Desktop\LeetCode240.Searcha2DMatrixII\LeetCode240.Searcha2DMatrixII\obj\Debug\LeetCode240.Searcha2DMatrixII.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode240.Searcha2DMatrixII\LeetCode240.Searcha2DMatrixII\obj\Debug\LeetCode240.Searcha2DMatrixII.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode240.Searcha2DMatrixII\LeetCode240.Searcha2DMatrixII\obj\Debug\LeetCode240.Searcha2DMatrixII.exe
+C:\Users\user\Desktop\LeetCode240.Searcha2DMatrixII\LeetCode240.Searcha2DMatrixII\obj\Debug\LeetCode240.Searcha2DMatrixII.pdb

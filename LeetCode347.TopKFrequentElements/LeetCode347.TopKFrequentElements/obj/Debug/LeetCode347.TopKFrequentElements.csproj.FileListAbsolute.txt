@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode347.TopKFrequentElements\LeetCode347.TopKFrequentElements\bin\Debug\LeetCode347.TopKFrequentElements.exe.config
+C:\Users\user\Desktop\LeetCode347.TopKFrequentElements\LeetCode347.TopKFrequentElements\bin\Debug\LeetCode347.TopKFrequentElements.exe
+C:\Users\user\Desktop\LeetCode347.TopKFrequentElements\LeetCode347.TopKFrequentElements\bin\Debug\LeetCode347.TopKFrequentElements.pdb
+C:\Users\user\Desktop\LeetCode347.TopKFrequentElements\LeetCode347.TopKFrequentElements\obj\Debug\LeetCode347.TopKFrequentElements.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode347.TopKFrequentElements\LeetCode347.TopKFrequentElements\obj\Debug\LeetCode347.TopKFrequentElements.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode347.TopKFrequentElements\LeetCode347.TopKFrequentElements\obj\Debug\LeetCode347.TopKFrequentElements.exe
+C:\Users\user\Desktop\LeetCode347.TopKFrequentElements\LeetCode347.TopKFrequentElements\obj\Debug\LeetCode347.TopKFrequentElements.pdb

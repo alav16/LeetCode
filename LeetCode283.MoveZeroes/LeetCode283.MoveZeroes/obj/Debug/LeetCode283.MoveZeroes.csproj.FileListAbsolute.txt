@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode283.MoveZeroes\LeetCode283.MoveZeroes\bin\Debug\LeetCode283.MoveZeroes.exe.config
+C:\Users\user\Desktop\LeetCode283.MoveZeroes\LeetCode283.MoveZeroes\bin\Debug\LeetCode283.MoveZeroes.exe
+C:\Users\user\Desktop\LeetCode283.MoveZeroes\LeetCode283.MoveZeroes\bin\Debug\LeetCode283.MoveZeroes.pdb
+C:\Users\user\Desktop\LeetCode283.MoveZeroes\LeetCode283.MoveZeroes\obj\Debug\LeetCode283.MoveZeroes.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode283.MoveZeroes\LeetCode283.MoveZeroes\obj\Debug\LeetCode283.MoveZeroes.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode283.MoveZeroes\LeetCode283.MoveZeroes\obj\Debug\LeetCode283.MoveZeroes.exe
+C:\Users\user\Desktop\LeetCode283.MoveZeroes\LeetCode283.MoveZeroes\obj\Debug\LeetCode283.MoveZeroes.pdb

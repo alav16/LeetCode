@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode3.LongestSubstringWithoutRepeatingCharacters\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{797B6792-53ED-4452-9B70-FEC00F30975B}|LeetCode3.LongestSubstringWithoutRepeatingCharacters\\LeetCode3.LongestSubstringWithoutRepeatingCharacters.csproj|c:\\users\\user\\desktop\\leetcode3.longestsubstringwithoutrepeatingcharacters\\leetcode3.longestsubstringwithoutrepeatingcharacters\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{797B6792-53ED-4452-9B70-FEC00F30975B}|LeetCode3.LongestSubstringWithoutRepeatingCharacters\\LeetCode3.LongestSubstringWithoutRepeatingCharacters.csproj|solutionrelative:leetcode3.longestsubstringwithoutrepeatingcharacters\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode3.LongestSubstringWithoutRepeatingCharacters\\LeetCode3.LongestSubstringWithoutRepeatingCharacters\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode3.LongestSubstringWithoutRepeatingCharacters\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode3.LongestSubstringWithoutRepeatingCharacters\\LeetCode3.LongestSubstringWithoutRepeatingCharacters\\Program.cs",
+              "RelativeToolTip": "LeetCode3.LongestSubstringWithoutRepeatingCharacters\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T12:03:59.805Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

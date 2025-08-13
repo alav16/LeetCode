@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode24.SwapNodesinPairs\LeetCode24.SwapNodesinPairs\bin\Debug\LeetCode24.SwapNodesinPairs.exe.config
+C:\Users\user\Desktop\LeetCode24.SwapNodesinPairs\LeetCode24.SwapNodesinPairs\bin\Debug\LeetCode24.SwapNodesinPairs.exe
+C:\Users\user\Desktop\LeetCode24.SwapNodesinPairs\LeetCode24.SwapNodesinPairs\bin\Debug\LeetCode24.SwapNodesinPairs.pdb
+C:\Users\user\Desktop\LeetCode24.SwapNodesinPairs\LeetCode24.SwapNodesinPairs\obj\Debug\LeetCode24.SwapNodesinPairs.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode24.SwapNodesinPairs\LeetCode24.SwapNodesinPairs\obj\Debug\LeetCode24.SwapNodesinPairs.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode24.SwapNodesinPairs\LeetCode24.SwapNodesinPairs\obj\Debug\LeetCode24.SwapNodesinPairs.exe
+C:\Users\user\Desktop\LeetCode24.SwapNodesinPairs\LeetCode24.SwapNodesinPairs\obj\Debug\LeetCode24.SwapNodesinPairs.pdb

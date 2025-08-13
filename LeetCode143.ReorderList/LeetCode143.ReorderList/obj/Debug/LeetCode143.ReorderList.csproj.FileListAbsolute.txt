@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode143.ReorderList\LeetCode143.ReorderList\bin\Debug\LeetCode143.ReorderList.exe.config
+C:\Users\user\Desktop\LeetCode143.ReorderList\LeetCode143.ReorderList\bin\Debug\LeetCode143.ReorderList.exe
+C:\Users\user\Desktop\LeetCode143.ReorderList\LeetCode143.ReorderList\bin\Debug\LeetCode143.ReorderList.pdb
+C:\Users\user\Desktop\LeetCode143.ReorderList\LeetCode143.ReorderList\obj\Debug\LeetCode143.ReorderList.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode143.ReorderList\LeetCode143.ReorderList\obj\Debug\LeetCode143.ReorderList.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode143.ReorderList\LeetCode143.ReorderList\obj\Debug\LeetCode143.ReorderList.exe
+C:\Users\user\Desktop\LeetCode143.ReorderList\LeetCode143.ReorderList\obj\Debug\LeetCode143.ReorderList.pdb

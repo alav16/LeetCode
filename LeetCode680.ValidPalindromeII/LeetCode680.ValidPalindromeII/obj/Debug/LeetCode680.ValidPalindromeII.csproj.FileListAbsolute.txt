@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode680.ValidPalindromeII\LeetCode680.ValidPalindromeII\obj\Debug\LeetCode680.ValidPalindromeII.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode680.ValidPalindromeII\LeetCode680.ValidPalindromeII\obj\Debug\LeetCode680.ValidPalindromeII.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode680.ValidPalindromeII\LeetCode680.ValidPalindromeII\bin\Debug\LeetCode680.ValidPalindromeII.exe.config
+C:\Users\user\Desktop\LeetCode680.ValidPalindromeII\LeetCode680.ValidPalindromeII\bin\Debug\LeetCode680.ValidPalindromeII.exe
+C:\Users\user\Desktop\LeetCode680.ValidPalindromeII\LeetCode680.ValidPalindromeII\bin\Debug\LeetCode680.ValidPalindromeII.pdb
+C:\Users\user\Desktop\LeetCode680.ValidPalindromeII\LeetCode680.ValidPalindromeII\obj\Debug\LeetCode680.ValidPalindromeII.exe
+C:\Users\user\Desktop\LeetCode680.ValidPalindromeII\LeetCode680.ValidPalindromeII\obj\Debug\LeetCode680.ValidPalindromeII.pdb

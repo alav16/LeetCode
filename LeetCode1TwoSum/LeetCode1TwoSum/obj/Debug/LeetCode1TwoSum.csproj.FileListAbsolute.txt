@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode1TwoSum\LeetCode1TwoSum\bin\Debug\LeetCode1TwoSum.exe.config
+C:\Users\user\Desktop\LeetCode1TwoSum\LeetCode1TwoSum\bin\Debug\LeetCode1TwoSum.exe
+C:\Users\user\Desktop\LeetCode1TwoSum\LeetCode1TwoSum\bin\Debug\LeetCode1TwoSum.pdb
+C:\Users\user\Desktop\LeetCode1TwoSum\LeetCode1TwoSum\obj\Debug\LeetCode1TwoSum.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode1TwoSum\LeetCode1TwoSum\obj\Debug\LeetCode1TwoSum.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode1TwoSum\LeetCode1TwoSum\obj\Debug\LeetCode1TwoSum.exe
+C:\Users\user\Desktop\LeetCode1TwoSum\LeetCode1TwoSum\obj\Debug\LeetCode1TwoSum.pdb

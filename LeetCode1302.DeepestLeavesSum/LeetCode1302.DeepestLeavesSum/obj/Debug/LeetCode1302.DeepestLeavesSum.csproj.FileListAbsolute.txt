@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode1302.DeepestLeavesSum\LeetCode1302.DeepestLeavesSum\bin\Debug\LeetCode1302.DeepestLeavesSum.exe.config
+C:\Users\user\Desktop\LeetCode1302.DeepestLeavesSum\LeetCode1302.DeepestLeavesSum\bin\Debug\LeetCode1302.DeepestLeavesSum.exe
+C:\Users\user\Desktop\LeetCode1302.DeepestLeavesSum\LeetCode1302.DeepestLeavesSum\bin\Debug\LeetCode1302.DeepestLeavesSum.pdb
+C:\Users\user\Desktop\LeetCode1302.DeepestLeavesSum\LeetCode1302.DeepestLeavesSum\obj\Debug\LeetCode1302.DeepestLeavesSum.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode1302.DeepestLeavesSum\LeetCode1302.DeepestLeavesSum\obj\Debug\LeetCode1302.DeepestLeavesSum.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode1302.DeepestLeavesSum\LeetCode1302.DeepestLeavesSum\obj\Debug\LeetCode1302.DeepestLeavesSum.exe
+C:\Users\user\Desktop\LeetCode1302.DeepestLeavesSum\LeetCode1302.DeepestLeavesSum\obj\Debug\LeetCode1302.DeepestLeavesSum.pdb

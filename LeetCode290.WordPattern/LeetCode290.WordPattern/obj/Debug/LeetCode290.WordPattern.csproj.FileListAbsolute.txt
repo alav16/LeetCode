@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\LeetCode290.WordPattern\LeetCode290.WordPattern\obj\Debug\LeetCode290.WordPattern.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode290.WordPattern\LeetCode290.WordPattern\obj\Debug\LeetCode290.WordPattern.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode290.WordPattern\LeetCode290.WordPattern\bin\Debug\LeetCode290.WordPattern.exe.config
+C:\Users\user\Desktop\LeetCode290.WordPattern\LeetCode290.WordPattern\bin\Debug\LeetCode290.WordPattern.exe
+C:\Users\user\Desktop\LeetCode290.WordPattern\LeetCode290.WordPattern\bin\Debug\LeetCode290.WordPattern.pdb
+C:\Users\user\Desktop\LeetCode290.WordPattern\LeetCode290.WordPattern\obj\Debug\LeetCode290.WordPattern.exe
+C:\Users\user\Desktop\LeetCode290.WordPattern\LeetCode290.WordPattern\obj\Debug\LeetCode290.WordPattern.pdb
+C:\Users\user\Desktop\LeetCode\LeetCode290.WordPattern\LeetCode290.WordPattern\bin\Debug\LeetCode290.WordPattern.exe.config
+C:\Users\user\Desktop\LeetCode\LeetCode290.WordPattern\LeetCode290.WordPattern\bin\Debug\LeetCode290.WordPattern.exe
+C:\Users\user\Desktop\LeetCode\LeetCode290.WordPattern\LeetCode290.WordPattern\bin\Debug\LeetCode290.WordPattern.pdb
+C:\Users\user\Desktop\LeetCode\LeetCode290.WordPattern\LeetCode290.WordPattern\obj\Debug\LeetCode290.WordPattern.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode\LeetCode290.WordPattern\LeetCode290.WordPattern\obj\Debug\LeetCode290.WordPattern.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode\LeetCode290.WordPattern\LeetCode290.WordPattern\obj\Debug\LeetCode290.WordPattern.exe
+C:\Users\user\Desktop\LeetCode\LeetCode290.WordPattern\LeetCode290.WordPattern\obj\Debug\LeetCode290.WordPattern.pdb

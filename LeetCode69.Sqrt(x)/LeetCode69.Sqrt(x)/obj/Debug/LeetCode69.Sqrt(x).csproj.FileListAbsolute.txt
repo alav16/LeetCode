@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode69.Sqrt(x)\LeetCode69.Sqrt(x)\bin\Debug\LeetCode69.Sqrt(x).exe.config
+C:\Users\user\Desktop\LeetCode69.Sqrt(x)\LeetCode69.Sqrt(x)\bin\Debug\LeetCode69.Sqrt(x).exe
+C:\Users\user\Desktop\LeetCode69.Sqrt(x)\LeetCode69.Sqrt(x)\bin\Debug\LeetCode69.Sqrt(x).pdb
+C:\Users\user\Desktop\LeetCode69.Sqrt(x)\LeetCode69.Sqrt(x)\obj\Debug\LeetCode69.Sqrt(x).csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode69.Sqrt(x)\LeetCode69.Sqrt(x)\obj\Debug\LeetCode69.Sqrt(x).csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode69.Sqrt(x)\LeetCode69.Sqrt(x)\obj\Debug\LeetCode69.Sqrt(x).exe
+C:\Users\user\Desktop\LeetCode69.Sqrt(x)\LeetCode69.Sqrt(x)\obj\Debug\LeetCode69.Sqrt(x).pdb

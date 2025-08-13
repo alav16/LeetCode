@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode\\LeetCode1721.SwappingNodesinaLinkedList\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7AD79D08-A493-44AF-9B5C-66289F76A53F}|LeetCode1721.SwappingNodesinaLinkedList\\LeetCode1721.SwappingNodesinaLinkedList.csproj|c:\\users\\user\\desktop\\leetcode\\leetcode1721.swappingnodesinalinkedlist\\leetcode1721.swappingnodesinalinkedlist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AD79D08-A493-44AF-9B5C-66289F76A53F}|LeetCode1721.SwappingNodesinaLinkedList\\LeetCode1721.SwappingNodesinaLinkedList.csproj|solutionrelative:leetcode1721.swappingnodesinalinkedlist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode\\LeetCode1721.SwappingNodesinaLinkedList\\LeetCode1721.SwappingNodesinaLinkedList\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode1721.SwappingNodesinaLinkedList\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode\\LeetCode1721.SwappingNodesinaLinkedList\\LeetCode1721.SwappingNodesinaLinkedList\\Program.cs",
+              "RelativeToolTip": "LeetCode1721.SwappingNodesinaLinkedList\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T17:07:46.106Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

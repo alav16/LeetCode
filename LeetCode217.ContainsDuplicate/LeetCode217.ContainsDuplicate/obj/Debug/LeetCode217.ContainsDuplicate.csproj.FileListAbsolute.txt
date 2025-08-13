@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode217.ContainsDuplicate\LeetCode217.ContainsDuplicate\bin\Debug\LeetCode217.ContainsDuplicate.exe.config
+C:\Users\user\Desktop\LeetCode217.ContainsDuplicate\LeetCode217.ContainsDuplicate\bin\Debug\LeetCode217.ContainsDuplicate.exe
+C:\Users\user\Desktop\LeetCode217.ContainsDuplicate\LeetCode217.ContainsDuplicate\bin\Debug\LeetCode217.ContainsDuplicate.pdb
+C:\Users\user\Desktop\LeetCode217.ContainsDuplicate\LeetCode217.ContainsDuplicate\obj\Debug\LeetCode217.ContainsDuplicate.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode217.ContainsDuplicate\LeetCode217.ContainsDuplicate\obj\Debug\LeetCode217.ContainsDuplicate.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode217.ContainsDuplicate\LeetCode217.ContainsDuplicate\obj\Debug\LeetCode217.ContainsDuplicate.exe
+C:\Users\user\Desktop\LeetCode217.ContainsDuplicate\LeetCode217.ContainsDuplicate\obj\Debug\LeetCode217.ContainsDuplicate.pdb

@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode61.RotateList\LeetCode61.RotateList\bin\Debug\LeetCode61.RotateList.exe.config
+C:\Users\user\Desktop\LeetCode61.RotateList\LeetCode61.RotateList\bin\Debug\LeetCode61.RotateList.exe
+C:\Users\user\Desktop\LeetCode61.RotateList\LeetCode61.RotateList\bin\Debug\LeetCode61.RotateList.pdb
+C:\Users\user\Desktop\LeetCode61.RotateList\LeetCode61.RotateList\obj\Debug\LeetCode61.RotateList.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode61.RotateList\LeetCode61.RotateList\obj\Debug\LeetCode61.RotateList.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode61.RotateList\LeetCode61.RotateList\obj\Debug\LeetCode61.RotateList.exe
+C:\Users\user\Desktop\LeetCode61.RotateList\LeetCode61.RotateList\obj\Debug\LeetCode61.RotateList.pdb

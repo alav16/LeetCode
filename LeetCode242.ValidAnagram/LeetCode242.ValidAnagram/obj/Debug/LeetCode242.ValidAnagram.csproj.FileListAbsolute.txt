@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode242.ValidAnagram\LeetCode242.ValidAnagram\bin\Debug\LeetCode242.ValidAnagram.exe.config
+C:\Users\user\Desktop\LeetCode242.ValidAnagram\LeetCode242.ValidAnagram\bin\Debug\LeetCode242.ValidAnagram.exe
+C:\Users\user\Desktop\LeetCode242.ValidAnagram\LeetCode242.ValidAnagram\bin\Debug\LeetCode242.ValidAnagram.pdb
+C:\Users\user\Desktop\LeetCode242.ValidAnagram\LeetCode242.ValidAnagram\obj\Debug\LeetCode242.ValidAnagram.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode242.ValidAnagram\LeetCode242.ValidAnagram\obj\Debug\LeetCode242.ValidAnagram.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode242.ValidAnagram\LeetCode242.ValidAnagram\obj\Debug\LeetCode242.ValidAnagram.exe
+C:\Users\user\Desktop\LeetCode242.ValidAnagram\LeetCode242.ValidAnagram\obj\Debug\LeetCode242.ValidAnagram.pdb

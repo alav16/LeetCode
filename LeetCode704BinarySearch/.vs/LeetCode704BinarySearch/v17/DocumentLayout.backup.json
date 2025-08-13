@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode704BinarySearch\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{11AD2949-DE0C-4E5F-B475-D4DA3CFF9942}|LeetCode704BinarySearch\\LeetCode704BinarySearch.csproj|c:\\users\\user\\desktop\\leetcode704binarysearch\\leetcode704binarysearch\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11AD2949-DE0C-4E5F-B475-D4DA3CFF9942}|LeetCode704BinarySearch\\LeetCode704BinarySearch.csproj|solutionrelative:leetcode704binarysearch\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode704BinarySearch\\LeetCode704BinarySearch\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode704BinarySearch\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode704BinarySearch\\LeetCode704BinarySearch\\Program.cs*",
+              "RelativeToolTip": "LeetCode704BinarySearch\\Program.cs*",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwC4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T13:05:19.924Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode257.BinaryTreePaths\LeetCode257.BinaryTreePaths\bin\Debug\LeetCode257.BinaryTreePaths.exe.config
+C:\Users\user\Desktop\LeetCode257.BinaryTreePaths\LeetCode257.BinaryTreePaths\bin\Debug\LeetCode257.BinaryTreePaths.exe
+C:\Users\user\Desktop\LeetCode257.BinaryTreePaths\LeetCode257.BinaryTreePaths\bin\Debug\LeetCode257.BinaryTreePaths.pdb
+C:\Users\user\Desktop\LeetCode257.BinaryTreePaths\LeetCode257.BinaryTreePaths\obj\Debug\LeetCode257.BinaryTreePaths.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode257.BinaryTreePaths\LeetCode257.BinaryTreePaths\obj\Debug\LeetCode257.BinaryTreePaths.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode257.BinaryTreePaths\LeetCode257.BinaryTreePaths\obj\Debug\LeetCode257.BinaryTreePaths.exe
+C:\Users\user\Desktop\LeetCode257.BinaryTreePaths\LeetCode257.BinaryTreePaths\obj\Debug\LeetCode257.BinaryTreePaths.pdb

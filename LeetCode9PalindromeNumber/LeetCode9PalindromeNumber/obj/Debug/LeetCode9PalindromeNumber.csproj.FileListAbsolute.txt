@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode9PalindromeNumber\LeetCode9PalindromeNumber\bin\Debug\LeetCode9PalindromeNumber.exe.config
+C:\Users\user\Desktop\LeetCode9PalindromeNumber\LeetCode9PalindromeNumber\bin\Debug\LeetCode9PalindromeNumber.exe
+C:\Users\user\Desktop\LeetCode9PalindromeNumber\LeetCode9PalindromeNumber\bin\Debug\LeetCode9PalindromeNumber.pdb
+C:\Users\user\Desktop\LeetCode9PalindromeNumber\LeetCode9PalindromeNumber\obj\Debug\LeetCode9PalindromeNumber.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode9PalindromeNumber\LeetCode9PalindromeNumber\obj\Debug\LeetCode9PalindromeNumber.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode9PalindromeNumber\LeetCode9PalindromeNumber\obj\Debug\LeetCode9PalindromeNumber.exe
+C:\Users\user\Desktop\LeetCode9PalindromeNumber\LeetCode9PalindromeNumber\obj\Debug\LeetCode9PalindromeNumber.pdb

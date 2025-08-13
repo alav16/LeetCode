@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode21.MergeTwoSortedLists\LeetCode21.MergeTwoSortedLists\bin\Debug\LeetCode21.MergeTwoSortedLists.exe.config
+C:\Users\user\Desktop\LeetCode21.MergeTwoSortedLists\LeetCode21.MergeTwoSortedLists\bin\Debug\LeetCode21.MergeTwoSortedLists.exe
+C:\Users\user\Desktop\LeetCode21.MergeTwoSortedLists\LeetCode21.MergeTwoSortedLists\bin\Debug\LeetCode21.MergeTwoSortedLists.pdb
+C:\Users\user\Desktop\LeetCode21.MergeTwoSortedLists\LeetCode21.MergeTwoSortedLists\obj\Debug\LeetCode21.MergeTwoSortedLists.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode21.MergeTwoSortedLists\LeetCode21.MergeTwoSortedLists\obj\Debug\LeetCode21.MergeTwoSortedLists.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode21.MergeTwoSortedLists\LeetCode21.MergeTwoSortedLists\obj\Debug\LeetCode21.MergeTwoSortedLists.exe
+C:\Users\user\Desktop\LeetCode21.MergeTwoSortedLists\LeetCode21.MergeTwoSortedLists\obj\Debug\LeetCode21.MergeTwoSortedLists.pdb

@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode114.FlattenBinaryTreetoLinkedList\LeetCode114.FlattenBinaryTreetoLinkedList\bin\Debug\LeetCode114.FlattenBinaryTreetoLinkedList.exe.config
+C:\Users\user\Desktop\LeetCode114.FlattenBinaryTreetoLinkedList\LeetCode114.FlattenBinaryTreetoLinkedList\bin\Debug\LeetCode114.FlattenBinaryTreetoLinkedList.exe
+C:\Users\user\Desktop\LeetCode114.FlattenBinaryTreetoLinkedList\LeetCode114.FlattenBinaryTreetoLinkedList\bin\Debug\LeetCode114.FlattenBinaryTreetoLinkedList.pdb
+C:\Users\user\Desktop\LeetCode114.FlattenBinaryTreetoLinkedList\LeetCode114.FlattenBinaryTreetoLinkedList\obj\Debug\LeetCode114.FlattenBinaryTreetoLinkedList.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode114.FlattenBinaryTreetoLinkedList\LeetCode114.FlattenBinaryTreetoLinkedList\obj\Debug\LeetCode114.FlattenBinaryTreetoLinkedList.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode114.FlattenBinaryTreetoLinkedList\LeetCode114.FlattenBinaryTreetoLinkedList\obj\Debug\LeetCode114.FlattenBinaryTreetoLinkedList.exe
+C:\Users\user\Desktop\LeetCode114.FlattenBinaryTreetoLinkedList\LeetCode114.FlattenBinaryTreetoLinkedList\obj\Debug\LeetCode114.FlattenBinaryTreetoLinkedList.pdb

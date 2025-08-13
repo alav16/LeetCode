@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode637.AverageofLevelsinBinaryTree\LeetCode637.AverageofLevelsinBinaryTree\bin\Debug\LeetCode637.AverageofLevelsinBinaryTree.exe.config
+C:\Users\user\Desktop\LeetCode637.AverageofLevelsinBinaryTree\LeetCode637.AverageofLevelsinBinaryTree\bin\Debug\LeetCode637.AverageofLevelsinBinaryTree.exe
+C:\Users\user\Desktop\LeetCode637.AverageofLevelsinBinaryTree\LeetCode637.AverageofLevelsinBinaryTree\bin\Debug\LeetCode637.AverageofLevelsinBinaryTree.pdb
+C:\Users\user\Desktop\LeetCode637.AverageofLevelsinBinaryTree\LeetCode637.AverageofLevelsinBinaryTree\obj\Debug\LeetCode637.AverageofLevelsinBinaryTree.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode637.AverageofLevelsinBinaryTree\LeetCode637.AverageofLevelsinBinaryTree\obj\Debug\LeetCode637.AverageofLevelsinBinaryTree.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode637.AverageofLevelsinBinaryTree\LeetCode637.AverageofLevelsinBinaryTree\obj\Debug\LeetCode637.AverageofLevelsinBinaryTree.exe
+C:\Users\user\Desktop\LeetCode637.AverageofLevelsinBinaryTree\LeetCode637.AverageofLevelsinBinaryTree\obj\Debug\LeetCode637.AverageofLevelsinBinaryTree.pdb

@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode501.FindModeinBinarySearchTree\LeetCode501.FindModeinBinarySearchTree\bin\Debug\LeetCode501.FindModeinBinarySearchTree.exe.config
+C:\Users\user\Desktop\LeetCode501.FindModeinBinarySearchTree\LeetCode501.FindModeinBinarySearchTree\bin\Debug\LeetCode501.FindModeinBinarySearchTree.exe
+C:\Users\user\Desktop\LeetCode501.FindModeinBinarySearchTree\LeetCode501.FindModeinBinarySearchTree\bin\Debug\LeetCode501.FindModeinBinarySearchTree.pdb
+C:\Users\user\Desktop\LeetCode501.FindModeinBinarySearchTree\LeetCode501.FindModeinBinarySearchTree\obj\Debug\LeetCode501.FindModeinBinarySearchTree.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode501.FindModeinBinarySearchTree\LeetCode501.FindModeinBinarySearchTree\obj\Debug\LeetCode501.FindModeinBinarySearchTree.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode501.FindModeinBinarySearchTree\LeetCode501.FindModeinBinarySearchTree\obj\Debug\LeetCode501.FindModeinBinarySearchTree.exe
+C:\Users\user\Desktop\LeetCode501.FindModeinBinarySearchTree\LeetCode501.FindModeinBinarySearchTree\obj\Debug\LeetCode501.FindModeinBinarySearchTree.pdb

@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode111.MinimumDepthofBinaryTree\LeetCode111.MinimumDepthofBinaryTree\bin\Debug\LeetCode111.MinimumDepthofBinaryTree.exe.config
+C:\Users\user\Desktop\LeetCode111.MinimumDepthofBinaryTree\LeetCode111.MinimumDepthofBinaryTree\bin\Debug\LeetCode111.MinimumDepthofBinaryTree.exe
+C:\Users\user\Desktop\LeetCode111.MinimumDepthofBinaryTree\LeetCode111.MinimumDepthofBinaryTree\bin\Debug\LeetCode111.MinimumDepthofBinaryTree.pdb
+C:\Users\user\Desktop\LeetCode111.MinimumDepthofBinaryTree\LeetCode111.MinimumDepthofBinaryTree\obj\Debug\LeetCode111.MinimumDepthofBinaryTree.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode111.MinimumDepthofBinaryTree\LeetCode111.MinimumDepthofBinaryTree\obj\Debug\LeetCode111.MinimumDepthofBinaryTree.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode111.MinimumDepthofBinaryTree\LeetCode111.MinimumDepthofBinaryTree\obj\Debug\LeetCode111.MinimumDepthofBinaryTree.exe
+C:\Users\user\Desktop\LeetCode111.MinimumDepthofBinaryTree\LeetCode111.MinimumDepthofBinaryTree\obj\Debug\LeetCode111.MinimumDepthofBinaryTree.pdb

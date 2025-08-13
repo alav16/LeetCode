@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode965.UnivaluedBinaryTree\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2AFC7D3F-84E9-426A-88E1-BDD8F9DAA57C}|LeetCode965.UnivaluedBinaryTree\\LeetCode965.UnivaluedBinaryTree.csproj|c:\\users\\user\\desktop\\leetcode965.univaluedbinarytree\\leetcode965.univaluedbinarytree\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AFC7D3F-84E9-426A-88E1-BDD8F9DAA57C}|LeetCode965.UnivaluedBinaryTree\\LeetCode965.UnivaluedBinaryTree.csproj|solutionrelative:leetcode965.univaluedbinarytree\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode965.UnivaluedBinaryTree\\LeetCode965.UnivaluedBinaryTree\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode965.UnivaluedBinaryTree\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode965.UnivaluedBinaryTree\\LeetCode965.UnivaluedBinaryTree\\Program.cs",
+              "RelativeToolTip": "LeetCode965.UnivaluedBinaryTree\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T13:03:04.173Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

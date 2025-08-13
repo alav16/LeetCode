@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode328.OddEvenLinkedList\LeetCode328.OddEvenLinkedList\bin\Debug\LeetCode328.OddEvenLinkedList.exe.config
+C:\Users\user\Desktop\LeetCode328.OddEvenLinkedList\LeetCode328.OddEvenLinkedList\bin\Debug\LeetCode328.OddEvenLinkedList.exe
+C:\Users\user\Desktop\LeetCode328.OddEvenLinkedList\LeetCode328.OddEvenLinkedList\bin\Debug\LeetCode328.OddEvenLinkedList.pdb
+C:\Users\user\Desktop\LeetCode328.OddEvenLinkedList\LeetCode328.OddEvenLinkedList\obj\Debug\LeetCode328.OddEvenLinkedList.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode328.OddEvenLinkedList\LeetCode328.OddEvenLinkedList\obj\Debug\LeetCode328.OddEvenLinkedList.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode328.OddEvenLinkedList\LeetCode328.OddEvenLinkedList\obj\Debug\LeetCode328.OddEvenLinkedList.exe
+C:\Users\user\Desktop\LeetCode328.OddEvenLinkedList\LeetCode328.OddEvenLinkedList\obj\Debug\LeetCode328.OddEvenLinkedList.pdb

@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode349.IntersectionofTwoArrays\LeetCode349.IntersectionofTwoArrays\bin\Debug\LeetCode349.IntersectionofTwoArrays.exe.config
+C:\Users\user\Desktop\LeetCode349.IntersectionofTwoArrays\LeetCode349.IntersectionofTwoArrays\bin\Debug\LeetCode349.IntersectionofTwoArrays.exe
+C:\Users\user\Desktop\LeetCode349.IntersectionofTwoArrays\LeetCode349.IntersectionofTwoArrays\bin\Debug\LeetCode349.IntersectionofTwoArrays.pdb
+C:\Users\user\Desktop\LeetCode349.IntersectionofTwoArrays\LeetCode349.IntersectionofTwoArrays\obj\Debug\LeetCode349.IntersectionofTwoArrays.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode349.IntersectionofTwoArrays\LeetCode349.IntersectionofTwoArrays\obj\Debug\LeetCode349.IntersectionofTwoArrays.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode349.IntersectionofTwoArrays\LeetCode349.IntersectionofTwoArrays\obj\Debug\LeetCode349.IntersectionofTwoArrays.exe
+C:\Users\user\Desktop\LeetCode349.IntersectionofTwoArrays\LeetCode349.IntersectionofTwoArrays\obj\Debug\LeetCode349.IntersectionofTwoArrays.pdb

@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode845.LongestMountaininArray\LeetCode845.LongestMountaininArray\obj\Debug\LeetCode845.LongestMountaininArray.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode845.LongestMountaininArray\LeetCode845.LongestMountaininArray\obj\Debug\LeetCode845.LongestMountaininArray.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode845.LongestMountaininArray\LeetCode845.LongestMountaininArray\bin\Debug\LeetCode845.LongestMountaininArray.exe.config
+C:\Users\user\Desktop\LeetCode845.LongestMountaininArray\LeetCode845.LongestMountaininArray\bin\Debug\LeetCode845.LongestMountaininArray.exe
+C:\Users\user\Desktop\LeetCode845.LongestMountaininArray\LeetCode845.LongestMountaininArray\bin\Debug\LeetCode845.LongestMountaininArray.pdb
+C:\Users\user\Desktop\LeetCode845.LongestMountaininArray\LeetCode845.LongestMountaininArray\obj\Debug\LeetCode845.LongestMountaininArray.exe
+C:\Users\user\Desktop\LeetCode845.LongestMountaininArray\LeetCode845.LongestMountaininArray\obj\Debug\LeetCode845.LongestMountaininArray.pdb

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode206.ReverseLinkedList\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{870BC1B7-643F-4BEF-9380-18471B5AA392}|LeetCode206.ReverseLinkedList\\LeetCode206.ReverseLinkedList.csproj|c:\\users\\user\\desktop\\leetcode206.reverselinkedlist\\leetcode206.reverselinkedlist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{870BC1B7-643F-4BEF-9380-18471B5AA392}|LeetCode206.ReverseLinkedList\\LeetCode206.ReverseLinkedList.csproj|solutionrelative:leetcode206.reverselinkedlist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode206.ReverseLinkedList\\LeetCode206.ReverseLinkedList\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode206.ReverseLinkedList\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode206.ReverseLinkedList\\LeetCode206.ReverseLinkedList\\Program.cs*",
+              "RelativeToolTip": "LeetCode206.ReverseLinkedList\\Program.cs*",
+              "ViewState": "AgIAACUAAAAAAAAAAAA5wCwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T06:27:07.237Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

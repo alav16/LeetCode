@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode299.BullsandCows\LeetCode299.BullsandCows\bin\Debug\LeetCode299.BullsandCows.exe.config
+C:\Users\user\Desktop\LeetCode299.BullsandCows\LeetCode299.BullsandCows\bin\Debug\LeetCode299.BullsandCows.exe
+C:\Users\user\Desktop\LeetCode299.BullsandCows\LeetCode299.BullsandCows\bin\Debug\LeetCode299.BullsandCows.pdb
+C:\Users\user\Desktop\LeetCode299.BullsandCows\LeetCode299.BullsandCows\obj\Debug\LeetCode299.BullsandCows.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode299.BullsandCows\LeetCode299.BullsandCows\obj\Debug\LeetCode299.BullsandCows.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode299.BullsandCows\LeetCode299.BullsandCows\obj\Debug\LeetCode299.BullsandCows.exe
+C:\Users\user\Desktop\LeetCode299.BullsandCows\LeetCode299.BullsandCows\obj\Debug\LeetCode299.BullsandCows.pdb

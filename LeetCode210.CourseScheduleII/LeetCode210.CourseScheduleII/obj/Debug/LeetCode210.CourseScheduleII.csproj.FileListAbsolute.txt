@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode210.CourseScheduleII\LeetCode210.CourseScheduleII\bin\Debug\LeetCode210.CourseScheduleII.exe.config
+C:\Users\user\Desktop\LeetCode210.CourseScheduleII\LeetCode210.CourseScheduleII\bin\Debug\LeetCode210.CourseScheduleII.exe
+C:\Users\user\Desktop\LeetCode210.CourseScheduleII\LeetCode210.CourseScheduleII\bin\Debug\LeetCode210.CourseScheduleII.pdb
+C:\Users\user\Desktop\LeetCode210.CourseScheduleII\LeetCode210.CourseScheduleII\obj\Debug\LeetCode210.CourseScheduleII.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode210.CourseScheduleII\LeetCode210.CourseScheduleII\obj\Debug\LeetCode210.CourseScheduleII.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode210.CourseScheduleII\LeetCode210.CourseScheduleII\obj\Debug\LeetCode210.CourseScheduleII.exe
+C:\Users\user\Desktop\LeetCode210.CourseScheduleII\LeetCode210.CourseScheduleII\obj\Debug\LeetCode210.CourseScheduleII.pdb

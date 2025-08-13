@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode1539KthMissingPositiveNumber\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{12D2CC70-B61B-48BF-A311-4CFA8BFBFAC1}|LeetCode1539KthMissingPositiveNumber\\LeetCode1539KthMissingPositiveNumber.csproj|c:\\users\\user\\desktop\\leetcode1539kthmissingpositivenumber\\leetcode1539kthmissingpositivenumber\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12D2CC70-B61B-48BF-A311-4CFA8BFBFAC1}|LeetCode1539KthMissingPositiveNumber\\LeetCode1539KthMissingPositiveNumber.csproj|solutionrelative:leetcode1539kthmissingpositivenumber\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode1539KthMissingPositiveNumber\\LeetCode1539KthMissingPositiveNumber\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode1539KthMissingPositiveNumber\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode1539KthMissingPositiveNumber\\LeetCode1539KthMissingPositiveNumber\\Program.cs",
+              "RelativeToolTip": "LeetCode1539KthMissingPositiveNumber\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T13:19:25.921Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

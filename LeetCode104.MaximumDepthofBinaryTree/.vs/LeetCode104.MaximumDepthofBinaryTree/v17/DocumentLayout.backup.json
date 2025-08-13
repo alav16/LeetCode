@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode104.MaximumDepthofBinaryTree\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8328F14F-1B18-4D9B-9C34-FDEACDF9CF8E}|LeetCode104.MaximumDepthofBinaryTree\\LeetCode104.MaximumDepthofBinaryTree.csproj|c:\\users\\user\\desktop\\leetcode104.maximumdepthofbinarytree\\leetcode104.maximumdepthofbinarytree\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8328F14F-1B18-4D9B-9C34-FDEACDF9CF8E}|LeetCode104.MaximumDepthofBinaryTree\\LeetCode104.MaximumDepthofBinaryTree.csproj|solutionrelative:leetcode104.maximumdepthofbinarytree\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode104.MaximumDepthofBinaryTree\\LeetCode104.MaximumDepthofBinaryTree\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode104.MaximumDepthofBinaryTree\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode104.MaximumDepthofBinaryTree\\LeetCode104.MaximumDepthofBinaryTree\\Program.cs",
+              "RelativeToolTip": "LeetCode104.MaximumDepthofBinaryTree\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T13:25:44.844Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

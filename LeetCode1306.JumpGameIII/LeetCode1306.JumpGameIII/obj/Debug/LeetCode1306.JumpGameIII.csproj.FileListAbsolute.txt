@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode1306.JumpGameIII\LeetCode1306.JumpGameIII\bin\Debug\LeetCode1306.JumpGameIII.exe.config
+C:\Users\user\Desktop\LeetCode1306.JumpGameIII\LeetCode1306.JumpGameIII\bin\Debug\LeetCode1306.JumpGameIII.exe
+C:\Users\user\Desktop\LeetCode1306.JumpGameIII\LeetCode1306.JumpGameIII\bin\Debug\LeetCode1306.JumpGameIII.pdb
+C:\Users\user\Desktop\LeetCode1306.JumpGameIII\LeetCode1306.JumpGameIII\obj\Debug\LeetCode1306.JumpGameIII.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode1306.JumpGameIII\LeetCode1306.JumpGameIII\obj\Debug\LeetCode1306.JumpGameIII.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode1306.JumpGameIII\LeetCode1306.JumpGameIII\obj\Debug\LeetCode1306.JumpGameIII.exe
+C:\Users\user\Desktop\LeetCode1306.JumpGameIII\LeetCode1306.JumpGameIII\obj\Debug\LeetCode1306.JumpGameIII.pdb

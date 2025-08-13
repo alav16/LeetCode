@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LeetCode347.TopKFrequentElements\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A50790E0-B6E2-4E95-B31A-BD9911DEF06B}|LeetCode347.TopKFrequentElements\\LeetCode347.TopKFrequentElements.csproj|c:\\users\\user\\desktop\\leetcode347.topkfrequentelements\\leetcode347.topkfrequentelements\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A50790E0-B6E2-4E95-B31A-BD9911DEF06B}|LeetCode347.TopKFrequentElements\\LeetCode347.TopKFrequentElements.csproj|solutionrelative:leetcode347.topkfrequentelements\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LeetCode347.TopKFrequentElements\\LeetCode347.TopKFrequentElements\\Program.cs",
+              "RelativeDocumentMoniker": "LeetCode347.TopKFrequentElements\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LeetCode347.TopKFrequentElements\\LeetCode347.TopKFrequentElements\\Program.cs",
+              "RelativeToolTip": "LeetCode347.TopKFrequentElements\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAkwD0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T11:57:00.059Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

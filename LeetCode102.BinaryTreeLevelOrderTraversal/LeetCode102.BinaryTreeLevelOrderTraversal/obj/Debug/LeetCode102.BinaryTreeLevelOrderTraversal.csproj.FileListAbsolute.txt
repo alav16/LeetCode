@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\LeetCode102.BinaryTreeLevelOrderTraversal\LeetCode102.BinaryTreeLevelOrderTraversal\bin\Debug\LeetCode102.BinaryTreeLevelOrderTraversal.exe.config
+C:\Users\user\Desktop\LeetCode102.BinaryTreeLevelOrderTraversal\LeetCode102.BinaryTreeLevelOrderTraversal\bin\Debug\LeetCode102.BinaryTreeLevelOrderTraversal.exe
+C:\Users\user\Desktop\LeetCode102.BinaryTreeLevelOrderTraversal\LeetCode102.BinaryTreeLevelOrderTraversal\bin\Debug\LeetCode102.BinaryTreeLevelOrderTraversal.pdb
+C:\Users\user\Desktop\LeetCode102.BinaryTreeLevelOrderTraversal\LeetCode102.BinaryTreeLevelOrderTraversal\obj\Debug\LeetCode102.BinaryTreeLevelOrderTraversal.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LeetCode102.BinaryTreeLevelOrderTraversal\LeetCode102.BinaryTreeLevelOrderTraversal\obj\Debug\LeetCode102.BinaryTreeLevelOrderTraversal.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LeetCode102.BinaryTreeLevelOrderTraversal\LeetCode102.BinaryTreeLevelOrderTraversal\obj\Debug\LeetCode102.BinaryTreeLevelOrderTraversal.exe
+C:\Users\user\Desktop\LeetCode102.BinaryTreeLevelOrderTraversal\LeetCode102.BinaryTreeLevelOrderTraversal\obj\Debug\LeetCode102.BinaryTreeLevelOrderTraversal.pdb
